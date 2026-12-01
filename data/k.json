@@ -10861,12 +10861,6 @@
             "rating": 1
         }
     ],
-    "keyznow health and social care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "kezban media and publishing": [
         {
             "type": 1,
@@ -22979,12 +22973,6 @@
             "rating": 1
         }
     ],
-    "kumonekta": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "kumor": [
         {
             "type": 1,
@@ -23648,6 +23636,16 @@
     "kx power": [
         {
             "type": 1,
+            "rating": 1
+        }
+    ],
+    "kx software": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
             "rating": 1
         }
     ],

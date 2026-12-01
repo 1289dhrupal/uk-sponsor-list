@@ -4889,12 +4889,6 @@
             "rating": 1
         }
     ],
-    "ikonic technology": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ikos construction london": [
         {
             "type": 1,
@@ -9007,6 +9001,12 @@
             "rating": 1
         }
     ],
+    "indian cafe racer": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "indian carickk": [
         {
             "type": 1,
@@ -12332,12 +12332,6 @@
         }
     ],
     "innotec solutions": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "innotech digital & display": [
         {
             "type": 1,
             "rating": 1
@@ -18575,12 +18569,6 @@
             "rating": 1
         }
     ],
-    "inverroy crisis management": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "inverse lighting design": [
         {
             "type": 1,
@@ -23467,13 +23455,19 @@
             "rating": 2
         }
     ],
-    "ivalua": [
+    "ivaho": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "ivalua": [
         {
             "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],

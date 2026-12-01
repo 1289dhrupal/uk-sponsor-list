@@ -1,10 +1,4 @@
 {
-    "lilo": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "limehouse newsagents": [
         {
             "type": 1,
@@ -232,6 +226,12 @@
         }
     ],
     "legalex solicitors": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "lilo": [
         {
             "type": 1,
             "rating": 1
@@ -2734,12 +2734,6 @@
         }
     ],
     "lagree fitness": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "lahore cafe bar manchester": [
         {
             "type": 1,
             "rating": 1
@@ -6161,12 +6155,6 @@
             "rating": 1
         }
     ],
-    "latitude consulting": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "latitude rcbi consultancy": [
         {
             "type": 1,
@@ -7589,13 +7577,19 @@
             "rating": 1
         }
     ],
-    "ldf operations t/a white oak": [
+    "ldd construction": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "ldf operations t/a white oak": [
         {
             "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -11781,12 +11775,6 @@
             "rating": 1
         }
     ],
-    "levetron": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "leviat": [
         {
             "type": 1,
@@ -13880,6 +13868,12 @@
         }
     ],
     "lifestyle-lets and lease": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "lifestyles residential": [
         {
             "type": 1,
             "rating": 1
@@ -17780,7 +17774,7 @@
         },
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "little sprout early years education and childcare": [
@@ -19769,6 +19763,12 @@
             "rating": 1
         }
     ],
+    "ln accountants": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "ln beauty t/a beautique": [
         {
             "type": 1,
@@ -19872,12 +19872,6 @@
         }
     ],
     "loa andover": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "loadbalancer org": [
         {
             "type": 1,
             "rating": 1
@@ -21587,6 +21581,12 @@
             "rating": 1
         }
     ],
+    "london accountancy & taxation": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "london accountancy hub": [
         {
             "type": 1,
@@ -21942,12 +21942,6 @@
         }
     ],
     "london boroughs richmond upon thames and wandsworth": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "london botanical drinks": [
         {
             "type": 1,
             "rating": 1
@@ -23617,6 +23611,10 @@
         {
             "type": 11,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "london road convenience store": [
@@ -25711,7 +25709,7 @@
             "rating": 1
         }
     ],
-    "lotus indian cuisine": [
+    "lotus indian cuisine t/a cumin lounge": [
         {
             "type": 1,
             "rating": 1
@@ -26246,12 +26244,6 @@
         }
     ],
     "love lens films & pictures": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "love luxury knightsbridge": [
         {
             "type": 1,
             "rating": 1
@@ -30712,12 +30704,6 @@
         }
     ],
     "lyons bowe": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "lyons business service ta mail boxes": [
         {
             "type": 1,
             "rating": 1

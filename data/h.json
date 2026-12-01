@@ -59,12 +59,6 @@
             "rating": 1
         }
     ],
-    "huber technology": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "harbour news": [
         {
             "type": 1,
@@ -1062,6 +1056,12 @@
         }
     ],
     "h morrison racing": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "h n r construction": [
         {
             "type": 1,
             "rating": 1
@@ -8820,6 +8820,12 @@
     "harry martin": [
         {
             "type": 1,
+            "rating": 1
+        }
+    ],
+    "harry meade": [
+        {
+            "type": 12,
             "rating": 1
         }
     ],
@@ -19557,12 +19563,6 @@
             "rating": 1
         }
     ],
-    "highlands and islands airports": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "highlands and islands students association": [
         {
             "type": 1,
@@ -21005,52 +21005,34 @@
             "rating": 1
         }
     ],
-    "hindu buddhist cultural association": [
-        {
-            "type": 10,
-            "rating": 2
-        },
-        {
-            "type": 11,
-            "rating": 2
-        },
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 2,
-            "rating": 1
-        }
-    ],
     "hindu centre east london radha krishna temple": [
         {
-            "type": 11,
-            "rating": 2
-        },
-        {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "hindu cultural association": [
         {
-            "type": 2,
-            "rating": 1
-        },
-        {
             "type": 11,
             "rating": 2
+        },
+        {
+            "type": 2,
+            "rating": 1
         }
     ],
     "hindu cultural association mata da mandir": [
         {
-            "type": 11,
-            "rating": 2
-        },
-        {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "hindu cultural organisation": [
@@ -21262,12 +21244,6 @@
         },
         {
             "type": 5,
-            "rating": 1
-        }
-    ],
-    "hingham christian fellowship": [
-        {
-            "type": 2,
             "rating": 1
         }
     ],
@@ -22906,6 +22882,12 @@
         }
     ],
     "hmi builders": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "hmk global": [
         {
             "type": 1,
             "rating": 1
@@ -25966,12 +25948,6 @@
         }
     ],
     "homewood solutions": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "homeworld2004": [
         {
             "type": 1,
             "rating": 1
@@ -34710,6 +34686,12 @@
         }
     ],
     "hanrue": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "huber technology": [
         {
             "type": 1,
             "rating": 1

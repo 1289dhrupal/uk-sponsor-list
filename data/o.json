@@ -5221,6 +5221,12 @@
             "rating": 1
         }
     ],
+    "oldbridge healthcare": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "oldbury energy solutions": [
         {
             "type": 1,
@@ -5421,12 +5427,6 @@
         {
             "type": 4,
             "rating": 2
-        }
-    ],
-    "olimp laboratories": [
-        {
-            "type": 1,
-            "rating": 1
         }
     ],
     "olio at the chequers": [
@@ -8418,12 +8418,6 @@
         }
     ],
     "one4m": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "oneaffiniti": [
         {
             "type": 1,
             "rating": 1
@@ -11918,12 +11912,6 @@
             "type": 5,
             "rating": 1
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "orbital mobile": [
         {
             "type": 1,
             "rating": 1

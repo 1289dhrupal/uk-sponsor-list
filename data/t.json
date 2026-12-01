@@ -5,12 +5,6 @@
             "rating": 1
         }
     ],
-    "tutis estates": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "trackback": [
         {
             "type": 1,
@@ -66,12 +60,6 @@
         }
     ],
     "the corner shop - premier": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "taste of chennai": [
         {
             "type": 1,
             "rating": 1
@@ -2629,6 +2617,12 @@
         {
             "type": 4,
             "rating": 2
+        }
+    ],
+    "the tiny thai": [
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "the sun hotel": [
@@ -5342,12 +5336,6 @@
         }
     ],
     "taina technology": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "tainotech holding": [
         {
             "type": 1,
             "rating": 1
@@ -8722,6 +8710,12 @@
         }
     ],
     "tasty plaice": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "tasty plaice sedgley": [
         {
             "type": 1,
             "rating": 1
@@ -23881,12 +23875,6 @@
             "rating": 1
         }
     ],
-    "the eacotts partnership": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the eagle house partnership": [
         {
             "type": 1,
@@ -26038,6 +26026,12 @@
         }
     ],
     "the gold standard charitable trust": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the golden bear leisure country and home": [
         {
             "type": 1,
             "rating": 1
@@ -34701,12 +34695,6 @@
             "rating": 1
         }
     ],
-    "the ralph veterinary referral centre": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the ramakrishna vedanta centre": [
         {
             "type": 2,
@@ -35218,6 +35206,16 @@
     "the redeemed christian church of god covenant restoration assembly peckham": [
         {
             "type": 2,
+            "rating": 1
+        }
+    ],
+    "the redeemed christian church of god faith assembly": [
+        {
+            "type": 2,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -39363,12 +39361,6 @@
             "rating": 2
         }
     ],
-    "the warren collection": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the warren residential lodge": [
         {
             "type": 1,
@@ -43296,12 +43288,6 @@
         }
     ],
     "threepwood consulting": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "threesixty brands": [
         {
             "type": 1,
             "rating": 1
@@ -50409,10 +50395,6 @@
         {
             "type": 5,
             "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
         }
     ],
     "totalenergies e&p": [
@@ -51204,6 +51186,12 @@
         }
     ],
     "townhead retail": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "townhill spice": [
         {
             "type": 1,
             "rating": 1
@@ -55101,6 +55089,12 @@
             "rating": 1
         }
     ],
+    "triangle legal": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "triangulate health": [
         {
             "type": 1,
@@ -57179,12 +57173,12 @@
     ],
     "troubadour properties": [
         {
-            "type": 4,
-            "rating": 2
-        },
-        {
             "type": 1,
             "rating": 1
+        },
+        {
+            "type": 4,
+            "rating": 2
         }
     ],
     "trouble maker": [
@@ -57816,6 +57810,12 @@
         }
     ],
     "trupcr europe": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "truro & penwith academy trust": [
         {
             "type": 1,
             "rating": 1
@@ -60436,6 +60436,12 @@
         }
     ],
     "tutelage care redbridge": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "tutis estates": [
         {
             "type": 1,
             "rating": 1

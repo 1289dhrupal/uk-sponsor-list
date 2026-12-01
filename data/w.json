@@ -537,6 +537,12 @@
             "rating": 1
         }
     ],
+    "whitby house care home": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "wall 2 wall": [
         {
             "type": 1,
@@ -3205,6 +3211,12 @@
             "rating": 1
         }
     ],
+    "wards corner community benefit society": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "wards solicitors": [
         {
             "type": 1,
@@ -3821,12 +3833,6 @@
             "rating": 1
         }
     ],
-    "wasdale head inn": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "wase": [
         {
             "type": 1,
@@ -4156,6 +4162,12 @@
         }
     ],
     "watanhalal": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "watch house associates": [
         {
             "type": 1,
             "rating": 1
@@ -5487,12 +5499,6 @@
             "rating": 1
         }
     ],
-    "wca environment": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "wcg abbey": [
         {
             "type": 1,
@@ -6388,12 +6394,6 @@
         }
     ],
     "web behaviour specialists": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "web control": [
         {
             "type": 1,
             "rating": 1
@@ -19465,6 +19465,18 @@
             "rating": 1
         }
     ],
+    "woodhouse healthcare": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "woodhouse pharmacy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "woodhouse mcr": [
         {
             "type": 1,
@@ -22970,12 +22982,6 @@
         }
     ],
     "wyld networks": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "wymars": [
         {
             "type": 1,
             "rating": 1

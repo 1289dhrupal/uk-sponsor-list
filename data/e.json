@@ -1,10 +1,4 @@
 {
-    "eleven hillrise investments": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "emerge management & communications": [
         {
             "type": 1,
@@ -3657,6 +3651,12 @@
             "rating": 1
         }
     ],
+    "eastrise": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "eastry pharmacy": [
         {
             "type": 1,
@@ -4158,12 +4158,6 @@
         }
     ],
     "eat gyros lab": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "eat lebo": [
         {
             "type": 1,
             "rating": 1
@@ -5340,6 +5334,12 @@
         }
     ],
     "eclat cosmetic": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "eclat tech": [
         {
             "type": 1,
             "rating": 1
@@ -7755,12 +7755,6 @@
             "rating": 1
         }
     ],
-    "edinburgh sports club": [
-        {
-            "type": 12,
-            "rating": 1
-        }
-    ],
     "edinburgh street food": [
         {
             "type": 1,
@@ -8363,6 +8357,12 @@
             "rating": 1
         }
     ],
+    "eduhaven learning": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "eduhorizon international": [
         {
             "type": 1,
@@ -8634,12 +8634,6 @@
         }
     ],
     "edyn": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ee glass": [
         {
             "type": 1,
             "rating": 1
@@ -10547,8 +10541,16 @@
             "rating": 2
         },
         {
+            "type": 2,
+            "rating": 1
+        },
+        {
             "type": 11,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "ekkosense": [
@@ -12456,6 +12458,12 @@
         }
     ],
     "eleven eastgate": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "eleven hillrise investments": [
         {
             "type": 1,
             "rating": 1
@@ -23399,24 +23407,14 @@
             "rating": 1
         }
     ],
-    "esdevium games": [
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "esea contemporary": [
-        {
-            "type": 1,
-            "rating": 1
-        },
         {
             "type": 4,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "esearchvision": [
@@ -32112,6 +32110,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "exsif ocs": [
         {
             "type": 1,
             "rating": 1

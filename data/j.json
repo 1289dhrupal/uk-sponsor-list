@@ -5045,16 +5045,16 @@
     ],
     "janssen-cilag": [
         {
-            "type": 8,
-            "rating": 2
-        },
-        {
             "type": 1,
             "rating": 1
         },
         {
             "type": 5,
             "rating": 1
+        },
+        {
+            "type": 8,
+            "rating": 2
         }
     ],
     "jant property holdings": [
@@ -5069,20 +5069,14 @@
             "rating": 1
         }
     ],
-    "jants capital": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "january": [
-        {
-            "type": 1,
-            "rating": 1
-        },
         {
             "type": 4,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "janus conservation": [
@@ -11895,12 +11889,6 @@
             "rating": 1
         }
     ],
-    "john harvey engineering": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "john hellyar and co": [
         {
             "type": 1,
@@ -15504,12 +15492,6 @@
         }
     ],
     "julian chiropractic": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "julian house": [
         {
             "type": 1,
             "rating": 1
