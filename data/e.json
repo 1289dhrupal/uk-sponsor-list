@@ -1103,6 +1103,12 @@
             "rating": 1
         }
     ],
+    "e n e": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "e on control solutions": [
         {
             "type": 1,
@@ -5731,12 +5737,6 @@
             "rating": 1
         }
     ],
-    "eco sports": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "eco subs": [
         {
             "type": 1,
@@ -9955,12 +9955,12 @@
     ],
     "eiffage genie civil": [
         {
-            "type": 1,
-            "rating": 1
-        },
-        {
             "type": 8,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         },
         {
             "type": 5,
@@ -9969,11 +9969,11 @@
     ],
     "eig global energy europe": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -12751,13 +12751,19 @@
             "rating": 1
         }
     ],
+    "eliko food distributors": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "elim foursquare gospel alliance": [
         {
             "type": 2,
             "rating": 1
         },
         {
-            "type": 11,
+            "type": 10,
             "rating": 2
         },
         {
@@ -12765,7 +12771,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 11,
             "rating": 2
         }
     ],
@@ -15692,6 +15698,12 @@
         }
     ],
     "emerald investment partners": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "emerald labs": [
         {
             "type": 1,
             "rating": 1
@@ -25488,6 +25500,12 @@
         },
         {
             "type": 5,
+            "rating": 1
+        }
+    ],
+    "eticloud": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],

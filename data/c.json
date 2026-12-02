@@ -3317,6 +3317,12 @@
             "rating": 1
         }
     ],
+    "cakes and bakes goodmayes": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "cakes and bakes luton": [
         {
             "type": 1,
@@ -11239,12 +11245,6 @@
             "rating": 1
         }
     ],
-    "caring crew": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "caring feathers": [
         {
             "type": 1,
@@ -17183,12 +17183,6 @@
             "rating": 1
         }
     ],
-    "cenovo": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "censo biotechnologies": [
         {
             "type": 1,
@@ -20660,6 +20654,12 @@
         }
     ],
     "chantry retirement homes": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "chantry tax & advisory": [
         {
             "type": 1,
             "rating": 1
@@ -34379,6 +34379,10 @@
     ],
     "clearstream london": [
         {
+            "type": 5,
+            "rating": 1
+        },
+        {
             "type": 1,
             "rating": 1
         }
@@ -34684,6 +34688,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "clenergy international": [
         {
             "type": 1,
             "rating": 1
@@ -47418,6 +47428,12 @@
         }
     ],
     "copley dental centre": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "copley point capital": [
         {
             "type": 1,
             "rating": 1
@@ -61031,6 +61047,12 @@
             "rating": 1
         }
     ],
+    "chobham pharmacy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "creative nails cambridge": [
         {
             "type": 1,
@@ -61161,11 +61183,11 @@
     ],
     "cutover": [
         {
-            "type": 1,
+            "type": 7,
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 1,
             "rating": 1
         },
         {

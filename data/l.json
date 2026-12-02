@@ -6531,6 +6531,10 @@
     ],
     "lavazza coffee": [
         {
+            "type": 5,
+            "rating": 1
+        },
+        {
             "type": 1,
             "rating": 1
         }
@@ -10291,12 +10295,6 @@
         {
             "type": 11,
             "rating": 2
-        }
-    ],
-    "leith hill plant": [
-        {
-            "type": 1,
-            "rating": 1
         }
     ],
     "leith mount surgery": [
@@ -16366,6 +16364,12 @@
         }
     ],
     "linra chemists": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "linray": [
         {
             "type": 1,
             "rating": 1
@@ -27731,6 +27735,12 @@
             "rating": 1
         }
     ],
+    "lubricants": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "lubrikem": [
         {
             "type": 1,
@@ -29281,12 +29291,6 @@
             "rating": 2
         }
     ],
-    "luson surgery": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "lusophonia": [
         {
             "type": 1,
@@ -29554,6 +29558,10 @@
         }
     ],
     "luvata welwyn garden": [
+        {
+            "type": 5,
+            "rating": 1
+        },
         {
             "type": 1,
             "rating": 1

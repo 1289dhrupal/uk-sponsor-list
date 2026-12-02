@@ -923,12 +923,6 @@
             "rating": 1
         }
     ],
-    "the bank": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "texaco widnes": [
         {
             "type": 1,
@@ -2202,6 +2196,12 @@
             "type": 1,
             "rating": 4
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the bank": [
         {
             "type": 1,
             "rating": 1
@@ -6506,12 +6506,6 @@
         }
     ],
     "tamar care london": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "tamar care southwest": [
         {
             "type": 1,
             "rating": 1
@@ -24689,6 +24683,10 @@
         {
             "type": 10,
             "rating": 2
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "the federation of european biochemical societies": [
@@ -31557,12 +31555,6 @@
             "rating": 2
         }
     ],
-    "the national hotel inn": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the national mathematics & science college": [
         {
             "type": 1,
@@ -34317,6 +34309,12 @@
             "rating": 1
         }
     ],
+    "the procurement partnership": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the production boutique": [
         {
             "type": 4,
@@ -35625,23 +35623,13 @@
             "rating": 1
         }
     ],
-    "the representative body of the church in wales": [
-        {
-            "type": 2,
-            "rating": 1
-        },
-        {
-            "type": 11,
-            "rating": 2
-        }
-    ],
     "the representative office of shanghai clearing house in london": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -35818,6 +35806,12 @@
         }
     ],
     "the river cafe": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the river club": [
         {
             "type": 1,
             "rating": 1
@@ -50051,6 +50045,12 @@
             "rating": 1
         }
     ],
+    "total care resources": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "total commodities": [
         {
             "type": 1,
@@ -51618,6 +51618,12 @@
         }
     ],
     "tquila automation": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "tquila fund of founders": [
         {
             "type": 1,
             "rating": 1
@@ -54508,6 +54514,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "trek courier": [
         {
             "type": 1,
             "rating": 1

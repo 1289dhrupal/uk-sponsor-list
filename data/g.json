@@ -17157,23 +17157,29 @@
             "rating": 1
         }
     ],
-    "godel technologies europe": [
+    "goddiva": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "godel technologies europe": [
         {
             "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],
     "godesic": [
         {
-            "type": 1,
+            "type": 7,
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 1,
             "rating": 1
         },
         {

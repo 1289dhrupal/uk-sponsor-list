@@ -2789,12 +2789,6 @@
             "rating": 1
         }
     ],
-    "s & s care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "s & s commercial trading": [
         {
             "type": 1,
@@ -9231,12 +9225,6 @@
             "rating": 1
         }
     ],
-    "sakushi restaurant": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sal cafe": [
         {
             "type": 1,
@@ -12502,6 +12490,12 @@
     "sandwich town cricket club": [
         {
             "type": 12,
+            "rating": 1
+        }
+    ],
+    "sandy arthur coach hire": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -19025,12 +19019,12 @@
     ],
     "scottish ballet": [
         {
-            "type": 4,
-            "rating": 2
-        },
-        {
             "type": 1,
             "rating": 1
+        },
+        {
+            "type": 4,
+            "rating": 2
         }
     ],
     "scottish borders council": [
@@ -20058,18 +20052,6 @@
         }
     ],
     "sea air and land forwarding": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "sea birds wombwell": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "sea birds fish and chips": [
         {
             "type": 1,
             "rating": 1
@@ -35763,6 +35745,12 @@
             "rating": 1
         }
     ],
+    "sierra cp engineering": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "sierra highlands": [
         {
             "type": 1,
@@ -41827,12 +41815,6 @@
             "rating": 1
         }
     ],
-    "skandihus": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "skandl co": [
         {
             "type": 1,
@@ -45056,6 +45038,16 @@
         }
     ],
     "smart choices": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "smart citizen charitable foundation": [
+        {
+            "type": 10,
+            "rating": 2
+        },
         {
             "type": 1,
             "rating": 1
@@ -60339,6 +60331,12 @@
             "rating": 1
         }
     ],
+    "springfield properties": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "springfield supplies & projects": [
         {
             "type": 1,
@@ -64607,6 +64605,10 @@
         {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "st james court hotel": [
@@ -65514,12 +65516,6 @@
         }
     ],
     "st oswald s hospice": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "st oswalds care home": [
         {
             "type": 1,
             "rating": 1
@@ -81421,12 +81417,6 @@
             "rating": 1
         }
     ],
-    "surefoot communications": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "surefreight sw": [
         {
             "type": 1,
@@ -84114,12 +84104,6 @@
         }
     ],
     "sweepix": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "sweepr technologies branch": [
         {
             "type": 1,
             "rating": 1

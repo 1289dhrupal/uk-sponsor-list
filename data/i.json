@@ -2771,6 +2771,12 @@
             "rating": 1
         }
     ],
+    "ictn": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "icts europe systems": [
         {
             "type": 1,
@@ -8648,12 +8654,6 @@
             "type": 10,
             "rating": 2
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "independent european certification": [
         {
             "type": 1,
             "rating": 1
@@ -15010,6 +15010,12 @@
         }
     ],
     "integrated doorset solutions": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "integrated ecological solutions": [
         {
             "type": 1,
             "rating": 1
