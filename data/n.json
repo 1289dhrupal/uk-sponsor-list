@@ -6311,6 +6311,12 @@
             "rating": 1
         }
     ],
+    "ncl traders": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "ncl trading": [
         {
             "type": 1,
@@ -11871,6 +11877,10 @@
     ],
     "new vogue international": [
         {
+            "type": 4,
+            "rating": 2
+        },
+        {
             "type": 1,
             "rating": 1
         }
@@ -15658,6 +15668,12 @@
         }
     ],
     "nicholas karel": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "nicholas mee & company": [
         {
             "type": 1,
             "rating": 1
@@ -20635,6 +20651,16 @@
             "rating": 1
         }
     ],
+    "normal computing": [
+        {
+            "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "norman broadbent executive search": [
         {
             "type": 1,
@@ -21098,6 +21124,12 @@
         }
     ],
     "north finchley specsavers hearcare": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "north hants golf club": [
         {
             "type": 1,
             "rating": 1
@@ -25477,6 +25509,12 @@
             "rating": 1
         }
     ],
+    "nt hotels": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "nt international": [
         {
             "type": 1,
@@ -26175,13 +26213,19 @@
             "rating": 1
         }
     ],
+    "numberscraft": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "numerator": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],

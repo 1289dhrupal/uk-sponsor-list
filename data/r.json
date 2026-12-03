@@ -2799,6 +2799,12 @@
             "rating": 1
         }
     ],
+    "ra care": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "ra cuisine": [
         {
             "type": 1,
@@ -18363,6 +18369,10 @@
     ],
     "restoration revival fellowship luton": [
         {
+            "type": 2,
+            "rating": 1
+        },
+        {
             "type": 11,
             "rating": 2
         }
@@ -23820,6 +23830,12 @@
         }
     ],
     "rivendale care": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "rivendale lodge emi care home": [
         {
             "type": 1,
             "rating": 1
@@ -36510,12 +36526,6 @@
         }
     ],
     "rays chemist": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "raj bari": [
         {
             "type": 1,
             "rating": 1

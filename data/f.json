@@ -1909,6 +1909,12 @@
             "rating": 1
         }
     ],
+    "fair move estate agent": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "fair oaks capital": [
         {
             "type": 1,
@@ -2010,6 +2016,12 @@
         }
     ],
     "fairburn house": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "faircross care home london": [
         {
             "type": 1,
             "rating": 1
@@ -3238,6 +3250,10 @@
         }
     ],
     "falcon purchasing": [
+        {
+            "type": 5,
+            "rating": 1
+        },
         {
             "type": 1,
             "rating": 1
@@ -16613,12 +16629,6 @@
             "rating": 1
         }
     ],
-    "follylak": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "fomo models & creative": [
         {
             "type": 4,
@@ -18552,12 +18562,6 @@
         }
     ],
     "forfar hot food": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "forfar supermarkets": [
         {
             "type": 1,
             "rating": 1
@@ -20952,7 +20956,7 @@
     "foxglove supported living": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "foxhill store": [
@@ -25716,6 +25720,12 @@
         },
         {
             "type": 5,
+            "rating": 1
+        }
+    ],
+    "functional movement physiotherapy": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],

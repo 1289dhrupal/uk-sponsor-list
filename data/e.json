@@ -4287,12 +4287,6 @@
             "rating": 1
         }
     ],
-    "eatbigfish": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "eatbrit enterprises": [
         {
             "type": 1,
@@ -4876,6 +4870,12 @@
         }
     ],
     "ec markets": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ec mk glebe farm": [
         {
             "type": 1,
             "rating": 1
@@ -6543,11 +6543,11 @@
     ],
     "ed dunlop racing": [
         {
-            "type": 12,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 12,
             "rating": 1
         }
     ],
@@ -10263,12 +10263,6 @@
             "rating": 1
         }
     ],
-    "eizah trading": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ej interiors": [
         {
             "type": 5,
@@ -11582,12 +11576,6 @@
         }
     ],
     "electricom": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "electrification solutions": [
         {
             "type": 1,
             "rating": 1
@@ -16959,6 +16947,12 @@
             "rating": 1
         }
     ],
+    "empress quilts & textiles": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "empress social care": [
         {
             "type": 1,
@@ -16972,6 +16966,12 @@
         }
     ],
     "empress stores": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "empyrean digital": [
         {
             "type": 1,
             "rating": 1
@@ -19471,11 +19471,11 @@
     ],
     "enlighten software": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -22651,12 +22651,6 @@
             "rating": 1
         }
     ],
-    "erdington medical": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "erdis nigeria": [
         {
             "type": 1,
@@ -24998,6 +24992,12 @@
         }
     ],
     "eta couriers": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "eta delta": [
         {
             "type": 1,
             "rating": 1

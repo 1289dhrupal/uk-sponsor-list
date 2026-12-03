@@ -2807,12 +2807,6 @@
             "rating": 1
         }
     ],
-    "s & s ta pepes piri piri": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "s & s halal butcher meat": [
         {
             "type": 1,
@@ -6243,11 +6237,11 @@
     ],
     "safari bidco": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -6300,6 +6294,12 @@
         }
     ],
     "safe building": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "safe care": [
         {
             "type": 1,
             "rating": 1
@@ -14023,12 +14023,6 @@
             "rating": 1
         }
     ],
-    "saracen care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "saracens cafe": [
         {
             "type": 1,
@@ -20914,7 +20908,7 @@
     "seaview house private nursing home": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "seaview residential home": [
@@ -25303,12 +25297,6 @@
             "rating": 1
         }
     ],
-    "sevcan health tourism consultancy": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sevdogg": [
         {
             "type": 1,
@@ -27049,6 +27037,12 @@
             "rating": 1
         }
     ],
+    "shagun holdings": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "shah & co accountants": [
         {
             "type": 1,
@@ -27532,6 +27526,12 @@
         }
     ],
     "shahzad halal butcher": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "shahzad halal butchers": [
         {
             "type": 1,
             "rating": 1
@@ -33898,12 +33898,6 @@
         }
     ],
     "shreeji cleaning and cooking": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "shreeji consultancy": [
         {
             "type": 1,
             "rating": 1
@@ -53051,6 +53045,12 @@
             "rating": 2
         }
     ],
+    "sound wave imaging & diagnostic imaging": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "soundhush": [
         {
             "type": 1,
@@ -53492,6 +53492,12 @@
         }
     ],
     "south east london mind": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "south east pharma": [
         {
             "type": 1,
             "rating": 1
@@ -56629,6 +56635,12 @@
             "rating": 1
         }
     ],
+    "specialist guarding": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "specialist health solutions": [
         {
             "type": 1,
@@ -57954,12 +57966,6 @@
         }
     ],
     "spice city": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "spice colliery": [
         {
             "type": 1,
             "rating": 1
@@ -65413,6 +65419,12 @@
             "rating": 1
         }
     ],
+    "st michaels falmouth": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "st michaels homes": [
         {
             "type": 1,
@@ -66503,7 +66515,7 @@
             "rating": 1
         }
     ],
-    "stack infrastructure emea": [
+    "stack infrastructure management emea": [
         {
             "type": 5,
             "rating": 1
@@ -70149,6 +70161,12 @@
             "rating": 1
         }
     ],
+    "stemnovate": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "stemran": [
         {
             "type": 1,
@@ -72341,6 +72359,12 @@
             "rating": 1
         }
     ],
+    "stoneferry post office and jackpot": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "stonefield street surgery": [
         {
             "type": 1,
@@ -72797,6 +72821,10 @@
         {
             "type": 5,
             "rating": 1
+        },
+        {
+            "type": 8,
+            "rating": 2
         }
     ],
     "storal learning": [
@@ -85752,12 +85780,6 @@
         }
     ],
     "sylheti bazar t/a sylheti bazar": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "sylhety foods": [
         {
             "type": 1,
             "rating": 1

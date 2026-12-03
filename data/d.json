@@ -5445,11 +5445,11 @@
     ],
     "datapao": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -6042,6 +6042,12 @@
         }
     ],
     "david andrew estates": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "david barbanel": [
         {
             "type": 1,
             "rating": 1
@@ -9453,6 +9459,10 @@
     ],
     "defor": [
         {
+            "type": 1,
+            "rating": 1
+        },
+        {
             "type": 5,
             "rating": 1
         }
@@ -10690,12 +10700,6 @@
         }
     ],
     "deltaticker": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "deltatrack": [
         {
             "type": 1,
             "rating": 1
@@ -17580,7 +17584,7 @@
     "digital hub": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "digital sign": [
@@ -25012,6 +25016,12 @@
         }
     ],
     "dp care": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "dp cleantech": [
         {
             "type": 1,
             "rating": 1

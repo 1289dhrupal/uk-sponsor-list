@@ -117,6 +117,16 @@
             "rating": 1
         }
     ],
+    "janan": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
+            "rating": 1
+        }
+    ],
     "jalsha tandoori restaurant": [
         {
             "type": 1,
@@ -4777,16 +4787,6 @@
             "rating": 1
         }
     ],
-    "janan": [
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "janan online": [
         {
             "type": 1,
@@ -9123,13 +9123,19 @@
             "rating": 1
         }
     ],
-    "jfrog": [
+    "jformento": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "jfrog": [
         {
             "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -16876,6 +16882,12 @@
         }
     ],
     "jy property cheltenham": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "jyliving": [
         {
             "type": 1,
             "rating": 1

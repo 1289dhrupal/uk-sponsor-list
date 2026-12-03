@@ -2931,6 +2931,12 @@
             "rating": 1
         }
     ],
+    "laistung": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "laiya": [
         {
             "type": 1,
@@ -7051,6 +7057,12 @@
             "rating": 1
         }
     ],
+    "laxant": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "laxmi devi 2024": [
         {
             "type": 1,
@@ -10745,6 +10757,12 @@
             "rating": 1
         }
     ],
+    "leo design systems": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "leo entertainment": [
         {
             "type": 1,
@@ -14368,6 +14386,12 @@
         }
     ],
     "lighton lighting": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "lightr lighting design": [
         {
             "type": 1,
             "rating": 1
@@ -18783,15 +18807,19 @@
         {
             "type": 1,
             "rating": 1
+        },
+        {
+            "type": 2,
+            "rating": 1
         }
     ],
     "living water baptist mission london": [
         {
-            "type": 2,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 2,
             "rating": 1
         }
     ],
@@ -19330,6 +19358,12 @@
         }
     ],
     "llandarcy park": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "llandeilo service station": [
         {
             "type": 1,
             "rating": 1
@@ -23017,6 +23051,12 @@
             "rating": 1
         }
     ],
+    "london kitchens design": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "london knightsbridge cosmetic clinic": [
         {
             "type": 1,
@@ -23628,12 +23668,6 @@
         }
     ],
     "london road foods": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "london road meat & groceries": [
         {
             "type": 1,
             "rating": 1
@@ -26350,12 +26384,6 @@
         }
     ],
     "love vaping": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "love view": [
         {
             "type": 1,
             "rating": 1

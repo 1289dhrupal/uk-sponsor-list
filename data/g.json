@@ -203,12 +203,6 @@
             "rating": 1
         }
     ],
-    "glanenig carehome": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "gaze": [
         {
             "type": 1,
@@ -2490,12 +2484,6 @@
         }
     ],
     "galaxy extend": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "galaxy foods pvt": [
         {
             "type": 1,
             "rating": 1
@@ -10615,6 +10603,12 @@
             "rating": 1
         }
     ],
+    "gills transport heathrow": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "gillygrade": [
         {
             "type": 1,
@@ -11820,6 +11814,18 @@
         }
     ],
     "glandy cross filling station and post office": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "glanenig": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "glanenig carehome": [
         {
             "type": 1,
             "rating": 1
@@ -21069,12 +21075,6 @@
             "rating": 1
         }
     ],
-    "grabify": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "grabyo": [
         {
             "type": 1,
@@ -21119,20 +21119,6 @@
         {
             "type": 2,
             "rating": 1
-        }
-    ],
-    "grace and mercy": [
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 10,
-            "rating": 2
-        },
-        {
-            "type": 11,
-            "rating": 2
         }
     ],
     "grace care 24/7": [
@@ -23969,12 +23955,12 @@
             "rating": 2
         },
         {
-            "type": 10,
-            "rating": 2
-        },
-        {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 10,
+            "rating": 2
         }
     ],
     "greater evangelism world crusade": [
@@ -28229,6 +28215,12 @@
             "rating": 1
         }
     ],
+    "gruff": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "grunberg and co ta grunberg and co": [
         {
             "type": 1,
@@ -31674,6 +31666,12 @@
         }
     ],
     "gym armor": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "gym4less hounslow": [
         {
             "type": 1,
             "rating": 1

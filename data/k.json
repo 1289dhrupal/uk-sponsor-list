@@ -1643,12 +1643,6 @@
             "rating": 1
         }
     ],
-    "k h potatoes": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "k k mini mart": [
         {
             "type": 1,
@@ -9337,16 +9331,16 @@
     ],
     "kent sri lankan buddhist cultural centre": [
         {
-            "type": 11,
-            "rating": 2
-        },
-        {
             "type": 10,
             "rating": 2
         },
         {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "kent st wines": [
@@ -19946,6 +19940,12 @@
         }
     ],
     "koryu": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "korza": [
         {
             "type": 1,
             "rating": 1

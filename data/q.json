@@ -1119,6 +1119,10 @@
     ],
     "qing liang buddhist association": [
         {
+            "type": 10,
+            "rating": 2
+        },
+        {
             "type": 11,
             "rating": 2
         }
@@ -1240,6 +1244,12 @@
         }
     ],
     "qmads": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "qmatter": [
         {
             "type": 1,
             "rating": 1
@@ -1695,7 +1705,7 @@
             "rating": 1
         }
     ],
-    "quadrature climate foundation": [
+    "quadrature charitable foundation": [
         {
             "type": 1,
             "rating": 1
@@ -2162,6 +2172,12 @@
         }
     ],
     "quality food center": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "quality food ingredients company": [
         {
             "type": 1,
             "rating": 1
