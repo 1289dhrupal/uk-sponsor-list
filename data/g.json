@@ -6095,6 +6095,12 @@
             "rating": 1
         }
     ],
+    "gelcard": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "geldenhuys": [
         {
             "type": 1,
@@ -8804,6 +8810,16 @@
         }
     ],
     "getwork construction and training": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "getyourguide": [
+        {
+            "type": 5,
+            "rating": 1
+        },
         {
             "type": 1,
             "rating": 1
@@ -12521,6 +12537,12 @@
             "rating": 1
         }
     ],
+    "glencare homes": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "glencarron homes": [
         {
             "type": 1,
@@ -13776,12 +13798,6 @@
         }
     ],
     "global foods international": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "global foods sot": [
         {
             "type": 1,
             "rating": 1

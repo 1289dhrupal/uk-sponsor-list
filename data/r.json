@@ -2802,7 +2802,7 @@
     "ra care": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "ra cuisine": [
@@ -4720,6 +4720,12 @@
         }
     ],
     "rainbow personnel": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "rainbow plants": [
         {
             "type": 1,
             "rating": 1
@@ -9220,12 +9226,6 @@
         }
     ],
     "rba acoustics": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "rba payroll": [
         {
             "type": 1,
             "rating": 1
@@ -26065,6 +26065,12 @@
             "rating": 1
         }
     ],
+    "rna agribio": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "rna analytics": [
         {
             "type": 1,
@@ -30801,14 +30807,20 @@
             "rating": 1
         }
     ],
-    "rothamsted research": [
+    "roth & mogul media holdings": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "rothamsted research": [
         {
             "type": 10,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         },
         {
             "type": 13,

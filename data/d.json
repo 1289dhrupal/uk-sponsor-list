@@ -1009,6 +1009,12 @@
             "rating": 1
         }
     ],
+    "d&m doors and windows": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "d&m service provider": [
         {
             "type": 1,
@@ -13241,12 +13247,6 @@
             "rating": 1
         }
     ],
-    "designhouse consultants": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "designific": [
         {
             "type": 1,
@@ -13932,6 +13932,12 @@
         }
     ],
     "dev hospitality": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "dev logic consulting": [
         {
             "type": 1,
             "rating": 1
@@ -25312,6 +25318,12 @@
         }
     ],
     "dr abid hussain - pearl medical centre": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "dr aisha ahmed": [
         {
             "type": 1,
             "rating": 1

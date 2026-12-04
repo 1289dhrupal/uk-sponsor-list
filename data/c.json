@@ -415,6 +415,12 @@
             "rating": 1
         }
     ],
+    "city pharmacy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "chezabir-restaurant": [
         {
             "type": 1,
@@ -10189,12 +10195,6 @@
             "rating": 1
         }
     ],
-    "care+ medicines t/ a wilmslow road pharmacy - chemists & health clinic": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "care-a-lot": [
         {
             "type": 1,
@@ -10696,6 +10696,12 @@
         }
     ],
     "careplex t/a tudor rose rest home": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "careplus health": [
         {
             "type": 1,
             "rating": 1
@@ -30721,6 +30727,16 @@
             "rating": 1
         }
     ],
+    "citic securities": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
+            "rating": 1
+        }
+    ],
     "citigaurd securedrive": [
         {
             "type": 1,
@@ -33074,6 +33090,12 @@
         }
     ],
     "clarity consulting associates": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "clarity environmental": [
         {
             "type": 1,
             "rating": 1
@@ -36812,16 +36834,6 @@
     "cls wind": [
         {
             "type": 5,
-            "rating": 1
-        }
-    ],
-    "clsa": [
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
             "rating": 1
         }
     ],
@@ -44643,6 +44655,12 @@
             "rating": 1
         }
     ],
+    "connectec": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "connected care": [
         {
             "type": 1,
@@ -46764,6 +46782,12 @@
         }
     ],
     "convertr media": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "convertsense": [
         {
             "type": 1,
             "rating": 1

@@ -819,6 +819,12 @@
             "rating": 1
         }
     ],
+    "sale dental care trading as sale dental spa": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "stockland green surgery": [
         {
             "type": 1,
@@ -12338,12 +12344,6 @@
             "type": 5,
             "rating": 1
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "sands caravan & camping": [
         {
             "type": 1,
             "rating": 1
@@ -26466,6 +26466,12 @@
         },
         {
             "type": 5,
+            "rating": 1
+        }
+    ],
+    "sgs logistics": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -40925,16 +40931,6 @@
             "rating": 1
         }
     ],
-    "six degrees holdings": [
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "six degrees labs": [
         {
             "type": 1,
@@ -52019,12 +52015,6 @@
             "rating": 1
         }
     ],
-    "sonichem": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sonicwall": [
         {
             "type": 1,
@@ -53145,11 +53135,11 @@
     ],
     "source international": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -84801,12 +84791,6 @@
             "rating": 1
         }
     ],
-    "swillbrook": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "swim ulster": [
         {
             "type": 12,
@@ -85828,6 +85812,12 @@
         }
     ],
     "sylvia grey dry cleaners": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "sylviaardo": [
         {
             "type": 1,
             "rating": 1
