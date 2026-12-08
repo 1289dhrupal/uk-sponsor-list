@@ -1377,6 +1377,12 @@
             "rating": 1
         }
     ],
+    "uhub": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "uhy calvert smith": [
         {
             "type": 1,
@@ -1924,6 +1930,12 @@
     "ulster rugby": [
         {
             "type": 12,
+            "rating": 1
+        }
+    ],
+    "ultasound-care scanning": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],

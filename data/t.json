@@ -1529,12 +1529,6 @@
             "rating": 1
         }
     ],
-    "the everest": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the folio collection": [
         {
             "type": 1,
@@ -6435,12 +6429,6 @@
             "rating": 1
         }
     ],
-    "tama agency": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "tama u k": [
         {
             "type": 5,
@@ -7194,6 +7182,12 @@
         }
     ],
     "tanishkaa11": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "tanishq ta muffin break": [
         {
             "type": 1,
             "rating": 1
@@ -15745,12 +15739,6 @@
             "rating": 1
         }
     ],
-    "tetbury dental practice": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "tetra building contractors": [
         {
             "type": 1,
@@ -17011,12 +16999,6 @@
         {
             "type": 8,
             "rating": 2
-        }
-    ],
-    "thali tray": [
-        {
-            "type": 1,
-            "rating": 1
         }
     ],
     "thalia waste management": [
@@ -21599,11 +21581,11 @@
     ],
     "the children s investment fund foundation": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -22103,6 +22085,12 @@
         {
             "type": 10,
             "rating": 2
+        }
+    ],
+    "the cock inn mugginton": [
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "the coconut bunch": [
@@ -23067,16 +23055,6 @@
             "rating": 1
         }
     ],
-    "the currency cloud": [
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 5,
-            "rating": 1
-        }
-    ],
     "the curry kitchen": [
         {
             "type": 1,
@@ -23941,6 +23919,12 @@
             "rating": 1
         }
     ],
+    "the economic competitiveness project": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the economist newspaper": [
         {
             "type": 5,
@@ -24497,6 +24481,12 @@
             "rating": 1
         }
     ],
+    "the evolution education trust": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the exams office": [
         {
             "type": 1,
@@ -24975,6 +24965,12 @@
             "rating": 1
         }
     ],
+    "the florence nightingale foundation": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the flower factory": [
         {
             "type": 1,
@@ -25384,12 +25380,6 @@
         }
     ],
     "the frontline organisation": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "the fruit tree day nursery": [
         {
             "type": 1,
             "rating": 1
@@ -26607,6 +26597,12 @@
             "rating": 1
         }
     ],
+    "the gurkha centre": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the gurkha naan": [
         {
             "type": 1,
@@ -27587,14 +27583,20 @@
             "rating": 1
         }
     ],
-    "the hudsonbec": [
+    "the huddle fc": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "the hudsonbec": [
         {
             "type": 4,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "the human dignity trust": [
@@ -29261,12 +29263,6 @@
             "rating": 1
         }
     ],
-    "the legends indian restaurant": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the lemonfield hotel": [
         {
             "type": 1,
@@ -30355,12 +30351,6 @@
             "rating": 1
         }
     ],
-    "the maple street restaurant": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the marble": [
         {
             "type": 1,
@@ -31060,20 +31050,6 @@
     "the missionary sisters for polish migrants": [
         {
             "type": 11,
-            "rating": 2
-        },
-        {
-            "type": 2,
-            "rating": 1
-        }
-    ],
-    "the missionary sisters of st columban": [
-        {
-            "type": 11,
-            "rating": 2
-        },
-        {
-            "type": 10,
             "rating": 2
         },
         {
@@ -37707,13 +37683,13 @@
             "rating": 1
         }
     ],
-    "the story collective": [
+    "the story department": [
         {
             "type": 1,
             "rating": 1
         }
     ],
-    "the story department": [
+    "the story mob": [
         {
             "type": 1,
             "rating": 1
@@ -37862,6 +37838,12 @@
         }
     ],
     "the surgery": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the surgery dr s r dey": [
         {
             "type": 1,
             "rating": 1
@@ -42355,11 +42337,11 @@
             "rating": 2
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -44542,24 +44524,6 @@
     "tilbury avr": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "tilbury education & cultural association": [
-        {
-            "type": 11,
-            "rating": 2
-        },
-        {
-            "type": 10,
-            "rating": 2
-        },
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 2,
             "rating": 1
         }
     ],
@@ -49669,6 +49633,12 @@
             "rating": 1
         }
     ],
+    "torr civils & building": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "torr fishing": [
         {
             "type": 1,
@@ -52129,19 +52099,13 @@
             "rating": 1
         }
     ],
-    "trades union congress": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "tradeshift network": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -53573,12 +53537,6 @@
             "rating": 1
         }
     ],
-    "trav expert": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "travancore blakeney": [
         {
             "type": 1,
@@ -54210,12 +54168,6 @@
         }
     ],
     "treatz sheff": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "treatz xpress london": [
         {
             "type": 1,
             "rating": 1
@@ -59736,12 +59688,6 @@
             "type": 5,
             "rating": 1
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "tunstall primary care": [
         {
             "type": 1,
             "rating": 1

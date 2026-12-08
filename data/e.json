@@ -7545,20 +7545,14 @@
             "rating": 1
         }
     ],
-    "edinburgh care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "edinburgh chinese christian church": [
-        {
-            "type": 2,
-            "rating": 1
-        },
         {
             "type": 10,
             "rating": 2
+        },
+        {
+            "type": 2,
+            "rating": 1
         }
     ],
     "edinburgh city mission scio": [
@@ -15637,6 +15631,12 @@
             "rating": 1
         }
     ],
+    "emerald care home": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "emerald care": [
         {
             "type": 1,
@@ -18853,12 +18853,6 @@
             "rating": 1
         }
     ],
-    "engineered solutions projects": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "engineered vibration solutions": [
         {
             "type": 1,
@@ -19912,7 +19906,7 @@
     "ensoaura": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "ensocell": [
@@ -29344,6 +29338,12 @@
         }
     ],
     "evolution radlett": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "evolution exotics referrals": [
         {
             "type": 1,
             "rating": 1

@@ -211,12 +211,6 @@
             "rating": 1
         }
     ],
-    "outpost": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "old infirmary": [
         {
             "type": 1,
@@ -2169,11 +2163,11 @@
     ],
     "oberix": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -2991,14 +2985,20 @@
             "rating": 1
         }
     ],
-    "ochil tower school": [
+    "ocg software": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "ochil tower school": [
         {
             "type": 10,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "ochiltree stores": [
@@ -6609,12 +6609,6 @@
             "rating": 1
         }
     ],
-    "ometis": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "omex agriculture": [
         {
             "type": 1,
@@ -7695,12 +7689,6 @@
             "rating": 1
         }
     ],
-    "one church leicester": [
-        {
-            "type": 10,
-            "rating": 2
-        }
-    ],
     "one circle events": [
         {
             "type": 1,
@@ -7708,12 +7696,6 @@
         }
     ],
     "one city global": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "one click crazy deals": [
         {
             "type": 1,
             "rating": 1
@@ -8046,6 +8028,12 @@
         }
     ],
     "one polo": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "one pool and spa wellness manufacturing trade": [
         {
             "type": 1,
             "rating": 1
@@ -10562,12 +10550,6 @@
         }
     ],
     "optilogic": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "optim system": [
         {
             "type": 1,
             "rating": 1
@@ -14651,12 +14633,6 @@
             "rating": 1
         }
     ],
-    "ote": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "otel solutions": [
         {
             "type": 1,
@@ -16930,6 +16906,12 @@
         }
     ],
     "oxford specsavers": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "oxford technical solutions": [
         {
             "type": 1,
             "rating": 1

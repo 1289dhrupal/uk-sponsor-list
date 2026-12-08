@@ -235,6 +235,12 @@
             "rating": 1
         }
     ],
+    "cherry grove nursing home": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "chalkstone convenience store": [
         {
             "type": 1,
@@ -9943,12 +9949,6 @@
             "rating": 1
         }
     ],
-    "care provision healthcare t/as philia lodge rest home": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "care qters": [
         {
             "type": 1,
@@ -13512,12 +13512,6 @@
         }
     ],
     "castle grove retirement home partnership": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "castle harbour investments": [
         {
             "type": 1,
             "rating": 1
@@ -19385,6 +19379,12 @@
             "rating": 1
         }
     ],
+    "cgp mep": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "cgr london": [
         {
             "type": 1,
@@ -19752,6 +19752,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "chainguard": [
         {
             "type": 1,
             "rating": 1
@@ -24784,12 +24790,6 @@
         }
     ],
     "chichester park hotel": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "chichester physio": [
         {
             "type": 1,
             "rating": 1
@@ -29867,12 +29867,6 @@
             "rating": 1
         }
     ],
-    "cindy & c": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "cindy care": [
         {
             "type": 1,
@@ -30491,6 +30485,12 @@
         {
             "type": 1,
             "rating": 1
+        }
+    ],
+    "cirque du soleil": [
+        {
+            "type": 4,
+            "rating": 2
         }
     ],
     "cirrico": [
@@ -32580,6 +32580,12 @@
         }
     ],
     "clandon care": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "clandon park nursery": [
         {
             "type": 1,
             "rating": 1
@@ -51099,32 +51105,22 @@
             "rating": 1
         }
     ],
-    "covenant players trust": [
-        {
-            "type": 11,
-            "rating": 2
-        },
-        {
-            "type": 2,
-            "rating": 1
-        }
-    ],
     "covenant restoration chapel international": [
-        {
-            "type": 10,
-            "rating": 2
-        },
         {
             "type": 4,
             "rating": 2
         },
         {
-            "type": 11,
+            "type": 10,
             "rating": 2
         },
         {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "covent garden dragon hall trust": [
@@ -54967,6 +54963,12 @@
             "rating": 1
         }
     ],
+    "crockford management": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "crockway farms": [
         {
             "type": 1,
@@ -56887,12 +56889,6 @@
             "rating": 1
         }
     ],
-    "crystal cash and carry": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "crystal cleaners iver": [
         {
             "type": 1,
@@ -58186,12 +58182,6 @@
         }
     ],
     "culquha farm": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "cult mia": [
         {
             "type": 1,
             "rating": 1

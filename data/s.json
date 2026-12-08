@@ -4751,6 +4751,12 @@
             "rating": 1
         }
     ],
+    "s2s security": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "s3 alliance": [
         {
             "type": 1,
@@ -6855,12 +6861,6 @@
             "rating": 1
         }
     ],
-    "saffron blues cafe": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "saffron brand consultants": [
         {
             "type": 1,
@@ -7632,12 +7632,6 @@
         }
     ],
     "sahana foods": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "sahar consulting pvt": [
         {
             "type": 1,
             "rating": 1
@@ -11819,12 +11813,6 @@
             "rating": 1
         }
     ],
-    "sand in your eye": [
-        {
-            "type": 4,
-            "rating": 2
-        }
-    ],
     "sand monitoring": [
         {
             "type": 1,
@@ -12595,20 +12583,14 @@
             "rating": 1
         }
     ],
-    "sang thai dorking": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sang-ngak-cho-dzong": [
-        {
-            "type": 11,
-            "rating": 2
-        },
         {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "sanga retail": [
@@ -12958,12 +12940,6 @@
     "sannico service station": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "sano genetics": [
-        {
-            "type": 7,
             "rating": 1
         }
     ],
@@ -13928,6 +13904,12 @@
         }
     ],
     "sar trading": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "sar ven": [
         {
             "type": 1,
             "rating": 1
@@ -15260,6 +15242,12 @@
         }
     ],
     "satsense": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "satt caterers": [
         {
             "type": 1,
             "rating": 1
@@ -19473,6 +19461,12 @@
             "rating": 1
         }
     ],
+    "scrums com": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "scrutobyte": [
         {
             "type": 1,
@@ -20238,10 +20232,6 @@
     "seabury securities": [
         {
             "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 5,
             "rating": 1
         }
     ],
@@ -21304,6 +21294,12 @@
         }
     ],
     "secure healthcare": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "secure homes management": [
         {
             "type": 1,
             "rating": 1
@@ -24460,12 +24456,6 @@
         }
     ],
     "serenity dining": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "serenity education": [
         {
             "type": 1,
             "rating": 1
@@ -29378,12 +29368,6 @@
         }
     ],
     "shaws huddersfield": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "shaws cars": [
         {
             "type": 1,
             "rating": 1
@@ -37755,6 +37739,12 @@
             "rating": 1
         }
     ],
+    "simba management": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "simba sash": [
         {
             "type": 1,
@@ -38716,6 +38706,12 @@
         }
     ],
     "simpson coulson": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "simpson developments": [
         {
             "type": 1,
             "rating": 1
@@ -40237,15 +40233,15 @@
     ],
     "sisl infotech": [
         {
+            "type": 1,
+            "rating": 1
+        },
+        {
             "type": 8,
             "rating": 2
         },
         {
             "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
             "rating": 1
         }
     ],
@@ -42759,12 +42755,6 @@
             "rating": 1
         }
     ],
-    "sky british enterprises": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sky care north wales": [
         {
             "type": 1,
@@ -43875,6 +43865,12 @@
             "rating": 1
         }
     ],
+    "sleek automotive": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "sleek car sales": [
         {
             "type": 1,
@@ -44184,6 +44180,12 @@
         }
     ],
     "sloan medical centre": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "sloan squared": [
         {
             "type": 1,
             "rating": 1
@@ -50345,7 +50347,7 @@
             "rating": 1
         }
     ],
-    "solarig": [
+    "solarig development": [
         {
             "type": 1,
             "rating": 1
@@ -52781,12 +52783,6 @@
             "rating": 1
         }
     ],
-    "sortera bio": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sortida": [
         {
             "type": 1,
@@ -55093,16 +55089,6 @@
             "rating": 1
         }
     ],
-    "sovereign pension": [
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 5,
-            "rating": 1
-        }
-    ],
     "sovereign safe deposit centres harrow": [
         {
             "type": 1,
@@ -55156,12 +55142,6 @@
         },
         {
             "type": 5,
-            "rating": 1
-        }
-    ],
-    "sovtech": [
-        {
-            "type": 1,
             "rating": 1
         }
     ],
@@ -65905,16 +65885,6 @@
             "rating": 1
         }
     ],
-    "st werburgh s derby": [
-        {
-            "type": 11,
-            "rating": 2
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "st werburghs food & wine": [
         {
             "type": 1,
@@ -67353,19 +67323,13 @@
             "rating": 1
         }
     ],
-    "stanley capital partners": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "stanley consultants": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -67576,6 +67540,12 @@
         }
     ],
     "stanwell road surgery": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "stape online": [
         {
             "type": 1,
             "rating": 1
@@ -72191,16 +72161,6 @@
             "rating": 1
         }
     ],
-    "stone harbor": [
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 5,
-            "rating": 1
-        }
-    ],
     "stone house care and medical": [
         {
             "type": 1,
@@ -76475,6 +76435,12 @@
             "rating": 1
         }
     ],
+    "subprime selections": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "subra foods": [
         {
             "type": 1,
@@ -79905,12 +79871,6 @@
             "rating": 1
         }
     ],
-    "supasweep": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "super 8 restaurants": [
         {
             "type": 1,
@@ -82150,12 +82110,6 @@
         }
     ],
     "sushi handroll": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "sushi haven chikchak noodles": [
         {
             "type": 1,
             "rating": 1

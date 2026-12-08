@@ -2287,12 +2287,6 @@
             "rating": 1
         }
     ],
-    "a&j big tops": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "a&j care": [
         {
             "type": 1,
@@ -5415,6 +5409,12 @@
             "rating": 1
         }
     ],
+    "aalia health care": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "aalo investment": [
         {
             "type": 1,
@@ -7350,6 +7350,12 @@
         }
     ],
     "abbeywell veterinary clinic": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "abbeywood tottington": [
         {
             "type": 1,
             "rating": 1
@@ -9365,6 +9371,12 @@
             "rating": 1
         }
     ],
+    "abrs": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "abrst": [
         {
             "type": 1,
@@ -9868,6 +9880,12 @@
         }
     ],
     "abv hair & beauty": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "abw architects": [
         {
             "type": 1,
             "rating": 1
@@ -12670,12 +12688,6 @@
         }
     ],
     "acountax": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "acoup": [
         {
             "type": 1,
             "rating": 1
@@ -16235,12 +16247,6 @@
             "rating": 1
         }
     ],
-    "adm healthcare": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "adm pressings": [
         {
             "type": 1,
@@ -18784,12 +18790,6 @@
         }
     ],
     "aerotech": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "aerotex": [
         {
             "type": 1,
             "rating": 1
@@ -25428,12 +25428,6 @@
         }
     ],
     "ak parcel": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ak pharma": [
         {
             "type": 1,
             "rating": 1
@@ -34973,23 +34967,29 @@
             "rating": 1
         }
     ],
-    "alphadyne asset management": [
-        {
-            "type": 5,
-            "rating": 1
-        },
+    "alphabet print": [
         {
             "type": 1,
             "rating": 1
         }
     ],
-    "alphagrep": [
+    "alphadyne asset management": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
+            "type": 5,
+            "rating": 1
+        }
+    ],
+    "alphagrep": [
+        {
             "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
             "rating": 1
         }
     ],
@@ -36870,12 +36870,6 @@
         }
     ],
     "am legends barber": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "am low carbon consulting": [
         {
             "type": 1,
             "rating": 1
@@ -42813,12 +42807,6 @@
             "rating": 1
         }
     ],
-    "angel care north": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "angel care": [
         {
             "type": 1,
@@ -44749,6 +44737,12 @@
             "rating": 1
         }
     ],
+    "anp construction": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "anp edinburgh": [
         {
             "type": 1,
@@ -44868,12 +44862,6 @@
         }
     ],
     "ans": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ans properties constructions": [
         {
             "type": 1,
             "rating": 1
@@ -45930,6 +45918,12 @@
         }
     ],
     "anything and every thing": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "anytime care leicester 2020": [
         {
             "type": 1,
             "rating": 1
@@ -48104,6 +48098,12 @@
         }
     ],
     "appletree support": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "applewood healthcare peterborough": [
         {
             "type": 1,
             "rating": 1
@@ -51315,6 +51315,12 @@
             "rating": 1
         }
     ],
+    "architectural coating solutions": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "architectural metalwork": [
         {
             "type": 1,
@@ -51800,6 +51806,12 @@
         }
     ],
     "arden university": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ardens solicitors": [
         {
             "type": 1,
             "rating": 1
@@ -52505,12 +52517,6 @@
             "rating": 1
         }
     ],
-    "arhz it": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ari traders": [
         {
             "type": 1,
@@ -53196,12 +53202,6 @@
         }
     ],
     "ark it": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ark maintenance": [
         {
             "type": 1,
             "rating": 1
@@ -60121,6 +60121,12 @@
             "rating": 1
         }
     ],
+    "asma community": [
+        {
+            "type": 10,
+            "rating": 2
+        }
+    ],
     "asma kebab": [
         {
             "type": 1,
@@ -62332,6 +62338,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "astoria foods": [
         {
             "type": 1,
             "rating": 1
@@ -64818,12 +64830,6 @@
         }
     ],
     "atrium underwriters": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "atrium workforce solutions": [
         {
             "type": 1,
             "rating": 1

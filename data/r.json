@@ -11241,6 +11241,12 @@
             "rating": 1
         }
     ],
+    "realm shift": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "realmpark health care petworth": [
         {
             "type": 1,
@@ -13303,6 +13309,16 @@
         {
             "type": 2,
             "rating": 1
+        }
+    ],
+    "redeemed christian church of god rccg grace assembly": [
+        {
+            "type": 2,
+            "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "redeemed christian church of god true vine centre": [
@@ -16017,12 +16033,6 @@
             "rating": 1
         }
     ],
-    "reliant mining": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "reliant solutions": [
         {
             "type": 1,
@@ -17400,16 +17410,6 @@
         },
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "repsol resources": [
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 5,
             "rating": 1
         }
     ],
@@ -20533,6 +20533,12 @@
         {
             "type": 1,
             "rating": 1
+        }
+    ],
+    "rhombus care": [
+        {
+            "type": 1,
+            "rating": 4
         }
     ],
     "rhondda cynon taf county borough council": [
@@ -25384,12 +25390,6 @@
         }
     ],
     "rks store": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "rksoft solutions": [
         {
             "type": 1,
             "rating": 1
@@ -36232,6 +36232,12 @@
         }
     ],
     "rymacare": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "rynly": [
         {
             "type": 1,
             "rating": 1
