@@ -2193,12 +2193,6 @@
             "rating": 1
         }
     ],
-    "ultra pcs": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ultra sonar systems": [
         {
             "type": 1,
@@ -2600,6 +2594,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "umika trading": [
         {
             "type": 1,
             "rating": 1

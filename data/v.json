@@ -2401,6 +2401,12 @@
             "rating": 1
         }
     ],
+    "value tech labs": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "value traders": [
         {
             "type": 1,
@@ -4809,12 +4815,6 @@
             "rating": 1
         }
     ],
-    "veg chennai srilalitha restaurant": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "veg express wholesale": [
         {
             "type": 1,
@@ -7143,7 +7143,7 @@
             "rating": 1
         }
     ],
-    "verysell technologies": [
+    "verysell ai": [
         {
             "type": 1,
             "rating": 1
@@ -8908,6 +8908,16 @@
         }
     ],
     "vidit technologies": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "vidrala & ireland": [
+        {
+            "type": 5,
+            "rating": 1
+        },
         {
             "type": 1,
             "rating": 1
@@ -12593,6 +12603,12 @@
             "rating": 1
         }
     ],
+    "vivanti tech": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "vivat music foundation": [
         {
             "type": 4,
@@ -14346,6 +14362,12 @@
         }
     ],
     "vooty amersham": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "veg chennai srilalitha restaurant": [
         {
             "type": 1,
             "rating": 1

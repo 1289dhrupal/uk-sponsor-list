@@ -7383,12 +7383,6 @@
             "rating": 1
         }
     ],
-    "sage care homes hazeldene": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sage care homes jansondean": [
         {
             "type": 1,
@@ -10066,6 +10060,12 @@
         }
     ],
     "saluda medical": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "salunda": [
         {
             "type": 1,
             "rating": 1
@@ -27491,6 +27491,12 @@
             "rating": 1
         }
     ],
+    "shahs logistics": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "shahs treats": [
         {
             "type": 1,
@@ -38378,12 +38384,6 @@
         }
     ],
     "simplor": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "simply asia romford": [
         {
             "type": 1,
             "rating": 1
@@ -51299,6 +51299,12 @@
             "rating": 1
         }
     ],
+    "solveai": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "solveidea": [
         {
             "type": 1,
@@ -59679,6 +59685,12 @@
             "rating": 1
         }
     ],
+    "sports fan outreach international": [
+        {
+            "type": 2,
+            "rating": 1
+        }
+    ],
     "sports for champions cic": [
         {
             "type": 1,
@@ -60228,6 +60240,12 @@
         },
         {
             "type": 5,
+            "rating": 1
+        }
+    ],
+    "springfall": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -76492,6 +76510,12 @@
         }
     ],
     "subsea energy solutions": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "subsea insight": [
         {
             "type": 1,
             "rating": 1

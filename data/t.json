@@ -3871,12 +3871,6 @@
             "rating": 1
         }
     ],
-    "t&j legacy": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "t&k euro trading": [
         {
             "type": 5,
@@ -8709,12 +8703,6 @@
             "rating": 1
         }
     ],
-    "tasty treats tasty": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "tasty s fresh fruits and vegetables": [
         {
             "type": 1,
@@ -9670,6 +9658,12 @@
         }
     ],
     "taylor & hart": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "taylor and taylor care": [
         {
             "type": 1,
             "rating": 1
@@ -11022,12 +11016,6 @@
         }
     ],
     "teasdale healthcare": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "teatimetrendsetter marketing": [
         {
             "type": 1,
             "rating": 1
@@ -15739,6 +15727,12 @@
             "rating": 1
         }
     ],
+    "teton ai": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "tetra building contractors": [
         {
             "type": 1,
@@ -18544,6 +18538,12 @@
         }
     ],
     "the arena grill and lounge": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the ark care principles": [
         {
             "type": 1,
             "rating": 1
@@ -24567,6 +24567,10 @@
         {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "the family dental practice": [
@@ -38068,6 +38072,12 @@
         }
     ],
     "the tandoori hut tn": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the tanera project": [
         {
             "type": 1,
             "rating": 1

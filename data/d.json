@@ -955,12 +955,6 @@
             "rating": 1
         }
     ],
-    "d&g property and investment": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "d&g restaurant": [
         {
             "type": 1,
@@ -8209,6 +8203,12 @@
             "rating": 1
         }
     ],
+    "dean ph": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "dean coopers": [
         {
             "type": 1,
@@ -9060,6 +9060,12 @@
         }
     ],
     "deep grc london": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "deep green technologies": [
         {
             "type": 1,
             "rating": 1
@@ -11949,6 +11955,20 @@
             "rating": 1
         }
     ],
+    "dentons and middle east": [
+        {
+            "type": 8,
+            "rating": 2
+        },
+        {
+            "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "dentoworld": [
         {
             "type": 1,
@@ -13508,12 +13528,6 @@
         }
     ],
     "dessert republic": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "dessert shop holdings": [
         {
             "type": 1,
             "rating": 1

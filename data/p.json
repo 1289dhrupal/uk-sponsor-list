@@ -2893,12 +2893,6 @@
             "rating": 1
         }
     ],
-    "padda": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "padda retail": [
         {
             "type": 1,
@@ -15845,11 +15839,11 @@
     ],
     "petredec europe": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -17914,6 +17908,12 @@
         }
     ],
     "phoenix fx": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "phoenix global media network": [
         {
             "type": 1,
             "rating": 1

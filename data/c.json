@@ -6921,12 +6921,6 @@
             "rating": 1
         }
     ],
-    "capaan day": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "capability scotland": [
         {
             "type": 1,
@@ -28679,19 +28673,13 @@
             "rating": 1
         }
     ],
-    "chs manco": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "cht bridgwater": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -36922,18 +36910,6 @@
         }
     ],
     "clubspark": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "clubsuperior": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "cicchetti": [
         {
             "type": 1,
             "rating": 1
