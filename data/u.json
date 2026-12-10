@@ -4939,12 +4939,6 @@
             "rating": 1
         }
     ],
-    "united international piping": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "united jewish israel appeal": [
         {
             "type": 4,
@@ -5196,6 +5190,12 @@
         }
     ],
     "united registrar of systems": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "united rental": [
         {
             "type": 1,
             "rating": 1

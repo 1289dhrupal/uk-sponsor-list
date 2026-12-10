@@ -7901,6 +7901,12 @@
             "rating": 1
         }
     ],
+    "rasons": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "rasons convenience store": [
         {
             "type": 1,
@@ -11166,6 +11172,12 @@
         }
     ],
     "realisable software": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "realistic resolutions": [
         {
             "type": 1,
             "rating": 1
@@ -20653,12 +20665,6 @@
             "rating": 1
         }
     ],
-    "ri logistics": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ri saffron inverness": [
         {
             "type": 1,
@@ -29675,19 +29681,15 @@
         {
             "type": 1,
             "rating": 1
-        },
-        {
-            "type": 5,
-            "rating": 1
         }
     ],
     "roots: globalscope edinburgh": [
         {
-            "type": 10,
+            "type": 11,
             "rating": 2
         },
         {
-            "type": 11,
+            "type": 10,
             "rating": 2
         },
         {

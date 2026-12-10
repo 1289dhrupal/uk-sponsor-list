@@ -3661,16 +3661,6 @@
             "rating": 1
         }
     ],
-    "wartsila energy storage": [
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "wartsila": [
         {
             "type": 5,
@@ -4966,6 +4956,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "wave active": [
         {
             "type": 1,
             "rating": 1
@@ -15524,6 +15520,12 @@
         }
     ],
     "wimbledon park montessori school": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "wimbledon preschool willows": [
         {
             "type": 1,
             "rating": 1

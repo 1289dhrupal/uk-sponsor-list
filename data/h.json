@@ -29577,6 +29577,12 @@
             "rating": 1
         }
     ],
+    "hr path legacy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "hr path": [
         {
             "type": 1,
@@ -31684,10 +31690,6 @@
         }
     ],
     "hummingbird partners": [
-        {
-            "type": 5,
-            "rating": 1
-        },
         {
             "type": 1,
             "rating": 1
