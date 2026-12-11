@@ -16151,12 +16151,6 @@
             "rating": 1
         }
     ],
-    "adl care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "adl global": [
         {
             "type": 1,
@@ -17056,6 +17050,12 @@
         }
     ],
     "advance engineering": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "advance flooring solutions": [
         {
             "type": 1,
             "rating": 1
@@ -18840,12 +18840,6 @@
             "type": 5,
             "rating": 1
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "aesg": [
         {
             "type": 1,
             "rating": 1
@@ -25529,6 +25523,12 @@
             "rating": 1
         }
     ],
+    "ak247 homes": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "aka europe": [
         {
             "type": 1,
@@ -25582,7 +25582,7 @@
     "akaal transport": [
         {
             "type": 1,
-            "rating": 4
+            "rating": 1
         }
     ],
     "akaba social": [
@@ -33738,12 +33738,6 @@
         }
     ],
     "allsop": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "allspace furnishings": [
         {
             "type": 1,
             "rating": 1
@@ -44247,12 +44241,6 @@
             "rating": 1
         }
     ],
-    "ankh houses": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ankorstore": [
         {
             "type": 5,
@@ -44567,12 +44555,6 @@
             "rating": 1
         }
     ],
-    "anne zamora": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "anne s day": [
         {
             "type": 1,
@@ -44659,21 +44641,21 @@
     ],
     "anomali": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
     "anomaly": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -45702,12 +45684,6 @@
             "type": 5,
             "rating": 1
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "antylles": [
         {
             "type": 1,
             "rating": 1
@@ -48529,11 +48505,11 @@
     ],
     "appsumer": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -52572,12 +52548,6 @@
         }
     ],
     "aria grace": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "aria healthcare": [
         {
             "type": 1,
             "rating": 1

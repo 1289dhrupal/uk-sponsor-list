@@ -8303,12 +8303,6 @@
             "rating": 1
         }
     ],
-    "taste africana": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "taste and flavours": [
         {
             "type": 1,
@@ -16400,12 +16394,6 @@
         }
     ],
     "tgh construction": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "tgi life sciences": [
         {
             "type": 1,
             "rating": 1
@@ -28417,6 +28405,12 @@
             "rating": 1
         }
     ],
+    "the johnson partnership": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the joint arab-british chamber of commerce": [
         {
             "type": 1,
@@ -30151,12 +30145,6 @@
             "rating": 1
         }
     ],
-    "the magnet bar derry": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the magpie cafe": [
         {
             "type": 1,
@@ -31262,12 +31250,6 @@
         }
     ],
     "the mount dental practice": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "the mount hotel country manor": [
         {
             "type": 1,
             "rating": 1
@@ -32971,16 +32953,16 @@
     ],
     "the pais project": [
         {
-            "type": 10,
-            "rating": 2
+            "type": 1,
+            "rating": 1
         },
         {
             "type": 11,
             "rating": 2
         },
         {
-            "type": 1,
-            "rating": 1
+            "type": 10,
+            "rating": 2
         },
         {
             "type": 2,
@@ -33118,6 +33100,12 @@
         }
     ],
     "the park surgery": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the park tower knightsbridge": [
         {
             "type": 1,
             "rating": 1
@@ -35241,6 +35229,12 @@
             "rating": 1
         }
     ],
+    "the redeemed christian church of god praise embassy eton wick": [
+        {
+            "type": 2,
+            "rating": 1
+        }
+    ],
     "the redeemed christian church of god praise palace": [
         {
             "type": 2,
@@ -37021,6 +37015,12 @@
             "rating": 1
         }
     ],
+    "the skincare sanctuary": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the sky farm shop": [
         {
             "type": 1,
@@ -37440,6 +37440,12 @@
         }
     ],
     "the sports consultancy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the sports council for wales -": [
         {
             "type": 1,
             "rating": 1
@@ -44238,6 +44244,12 @@
         }
     ],
     "tiger cuisine": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "tiger developments": [
         {
             "type": 1,
             "rating": 1
@@ -51105,12 +51117,6 @@
             "rating": 1
         }
     ],
-    "town tea cafe": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "town thorns care": [
         {
             "type": 1,
@@ -52400,6 +52406,12 @@
         }
     ],
     "trafford joinery": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "trafford leisure cic": [
         {
             "type": 1,
             "rating": 1
@@ -55131,18 +55143,6 @@
             "rating": 1
         }
     ],
-    "tribez": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "tribez steak and grill": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "tribhuvan": [
         {
             "type": 1,
@@ -56623,12 +56623,6 @@
         {
             "type": 11,
             "rating": 2
-        }
-    ],
-    "trishi enterprise": [
-        {
-            "type": 1,
-            "rating": 1
         }
     ],
     "trishla foods": [
@@ -62404,6 +62398,12 @@
         }
     ],
     "tapuach": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the strand hotel": [
         {
             "type": 1,
             "rating": 1

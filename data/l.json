@@ -4347,12 +4347,6 @@
             "rating": 1
         }
     ],
-    "landmark builders": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "landmark care homes": [
         {
             "type": 1,
@@ -11713,6 +11707,12 @@
             "rating": 1
         }
     ],
+    "levent borek fitzrovia": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "leveon accounting solution": [
         {
             "type": 1,
@@ -17136,7 +17136,7 @@
     "little acre care home": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "little agnes nursery": [
