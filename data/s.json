@@ -2357,12 +2357,6 @@
             "rating": 1
         }
     ],
-    "sushi maguro": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "stage stubs and class manager": [
         {
             "type": 1,
@@ -6785,16 +6779,6 @@
             "rating": 1
         }
     ],
-    "safetyculture": [
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "safetykleen": [
         {
             "type": 1,
@@ -7863,7 +7847,7 @@
             "rating": 1
         }
     ],
-    "sai accounting and business consultants /": [
+    "sai accounting and business consultants": [
         {
             "type": 1,
             "rating": 1
@@ -13165,12 +13149,6 @@
             "rating": 1
         }
     ],
-    "sant restaurant s": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sant sai": [
         {
             "type": 1,
@@ -17681,6 +17659,12 @@
             "rating": 1
         }
     ],
+    "schiedel chimney systems": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "schillings international": [
         {
             "type": 1,
@@ -19530,6 +19514,12 @@
         }
     ],
     "scuffs": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "scullion bruce and company": [
         {
             "type": 1,
             "rating": 1
@@ -21418,6 +21408,12 @@
         }
     ],
     "secure trade": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "secure trust bank public company": [
         {
             "type": 1,
             "rating": 1
@@ -45147,6 +45143,12 @@
             "rating": 1
         }
     ],
+    "smart energy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "smart eng": [
         {
             "type": 1,
@@ -49635,6 +49637,12 @@
             "rating": 1
         }
     ],
+    "softcat": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "softech rail": [
         {
             "type": 5,
@@ -50968,6 +50976,12 @@
             "type": 4,
             "rating": 2
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "solo home energy": [
         {
             "type": 1,
             "rating": 1
@@ -58373,12 +58387,6 @@
             "rating": 1
         }
     ],
-    "spice tavern": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "spice up grill": [
         {
             "type": 1,
@@ -63827,12 +63835,6 @@
             "rating": 1
         }
     ],
-    "st austell brewery company": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "st austell cricket club": [
         {
             "type": 12,
@@ -64362,6 +64364,12 @@
         }
     ],
     "st francis care home": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "st francis of assisi catholic academy trust": [
         {
             "type": 1,
             "rating": 1
@@ -68735,6 +68743,12 @@
             "rating": 1
         }
     ],
+    "starry hospitality": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "stars accountants": [
         {
             "type": 1,
@@ -69164,6 +69178,12 @@
         }
     ],
     "station road mini market": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "station road pharmacy": [
         {
             "type": 1,
             "rating": 1
@@ -71828,12 +71848,6 @@
             "type": 13,
             "rating": 2
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "stockport ventures pizza": [
         {
             "type": 1,
             "rating": 1
@@ -75071,6 +75085,12 @@
             "rating": 1
         }
     ],
+    "stuart canvas": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "stuart delivery": [
         {
             "type": 1,
@@ -77650,6 +77670,16 @@
         },
         {
             "type": 1,
+            "rating": 1
+        }
+    ],
+    "sumary": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
             "rating": 1
         }
     ],

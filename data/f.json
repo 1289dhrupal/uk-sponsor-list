@@ -5187,12 +5187,6 @@
             "rating": 1
         }
     ],
-    "fast guj construction": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "fast installations": [
         {
             "type": 1,
@@ -5542,12 +5536,6 @@
         }
     ],
     "fat cafe": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "fat cat hospitality": [
         {
             "type": 1,
             "rating": 1
@@ -8039,6 +8027,12 @@
             "rating": 1
         }
     ],
+    "fghomecare": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "fgl marine": [
         {
             "type": 1,
@@ -10078,6 +10072,12 @@
         }
     ],
     "finest letting": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "finest smile": [
         {
             "type": 1,
             "rating": 1
@@ -17284,6 +17284,12 @@
         }
     ],
     "food standards agency": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "food strategy associates europe": [
         {
             "type": 1,
             "rating": 1
@@ -25771,12 +25777,6 @@
             "rating": 1
         }
     ],
-    "fundingxchange": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "fundonion": [
         {
             "type": 1,
@@ -25839,11 +25839,11 @@
     ],
     "funko": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],

@@ -4945,20 +4945,14 @@
             "rating": 1
         }
     ],
-    "panjab logistics": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "panjab radio": [
-        {
-            "type": 4,
-            "rating": 2
-        },
         {
             "type": 1,
             "rating": 4
+        },
+        {
+            "type": 4,
+            "rating": 2
         }
     ],
     "panjabi guardian & multi-lingual publishers": [
@@ -8282,6 +8276,12 @@
         }
     ],
     "passiflora": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "passinc": [
         {
             "type": 1,
             "rating": 1
@@ -12918,6 +12918,12 @@
         }
     ],
     "pennine kennedy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "pennine manufacturing": [
         {
             "type": 1,
             "rating": 1
@@ -20584,12 +20590,6 @@
         }
     ],
     "pink berry cars": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "pink castle": [
         {
             "type": 1,
             "rating": 1
@@ -42333,6 +42333,12 @@
             "rating": 1
         }
     ],
+    "purus wind fleet management": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "purvi": [
         {
             "type": 1,
@@ -43162,12 +43168,6 @@
         }
     ],
     "pc and fonetech": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ptotax plus accountants": [
         {
             "type": 1,
             "rating": 1

@@ -2181,11 +2181,11 @@
     ],
     "valo energy": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -11204,7 +11204,7 @@
     "vishomil": [
         {
             "type": 1,
-            "rating": 4
+            "rating": 1
         }
     ],
     "vishram nautam patel": [

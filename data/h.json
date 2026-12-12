@@ -926,7 +926,7 @@
     "h e direct": [
         {
             "type": 1,
-            "rating": 4
+            "rating": 1
         }
     ],
     "h equestrian": [
@@ -6552,12 +6552,6 @@
         }
     ],
     "happy eats": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "happy healthy life": [
         {
             "type": 1,
             "rating": 1
@@ -23317,6 +23311,12 @@
             "rating": 1
         }
     ],
+    "hobson s fish and chips": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "hobsons fish & chips charing cross": [
         {
             "type": 1,
@@ -25674,7 +25674,7 @@
     "homeleigh residential care home": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "homeless oxfordshire": [

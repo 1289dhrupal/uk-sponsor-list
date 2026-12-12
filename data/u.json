@@ -29,6 +29,16 @@
             "rating": 1
         }
     ],
+    "unico": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
+            "rating": 1
+        }
+    ],
     "union collective": [
         {
             "type": 1,
@@ -3264,16 +3274,6 @@
         }
     ],
     "unicity medical centre": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "unico": [
-        {
-            "type": 5,
-            "rating": 1
-        },
         {
             "type": 1,
             "rating": 1

@@ -4623,6 +4623,12 @@
             "rating": 1
         }
     ],
+    "darwen healthlink": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "darwen pizza & grill": [
         {
             "type": 1,
@@ -6000,12 +6006,6 @@
         }
     ],
     "davenport off-licence": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "daventry dental care": [
         {
             "type": 1,
             "rating": 1
@@ -26835,7 +26835,7 @@
             "rating": 1
         }
     ],
-    "dream care norwich ta fuchsia homecare norwich": [
+    "dream care norwich": [
         {
             "type": 1,
             "rating": 1
@@ -28719,11 +28719,11 @@
     ],
     "dsv air & sea": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -30458,6 +30458,12 @@
         }
     ],
     "durban curry club": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "durban super transport": [
         {
             "type": 1,
             "rating": 1

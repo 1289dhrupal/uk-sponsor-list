@@ -6433,12 +6433,6 @@
             "rating": 1
         }
     ],
-    "kaya builders": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "kaya intelligence": [
         {
             "type": 1,
@@ -14997,6 +14991,16 @@
             "rating": 1
         }
     ],
+    "kinly": [
+        {
+            "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "kinmel lodge": [
         {
             "type": 1,
@@ -19229,12 +19233,6 @@
             "rating": 1
         }
     ],
-    "konero": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "konesh & co": [
         {
             "type": 1,
@@ -21783,12 +21781,6 @@
             "rating": 1
         }
     ],
-    "ks fast foods": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ks logico": [
         {
             "type": 1,
@@ -21939,19 +21931,13 @@
             "rating": 1
         }
     ],
-    "ksi food": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ksimc of leeds": [
         {
-            "type": 11,
+            "type": 10,
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 11,
             "rating": 2
         },
         {
