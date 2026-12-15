@@ -1515,12 +1515,6 @@
             "rating": 1
         }
     ],
-    "nabeela immigration": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "nabil le petite": [
         {
             "type": 1,
@@ -3429,6 +3423,12 @@
             "rating": 1
         }
     ],
+    "nasa technologies": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "nasadimalik": [
         {
             "type": 1,
@@ -3520,7 +3520,7 @@
     "nash alliance": [
         {
             "type": 1,
-            "rating": 4
+            "rating": 1
         }
     ],
     "nash care homes": [
@@ -6611,12 +6611,6 @@
             "rating": 1
         }
     ],
-    "neara": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "neara software": [
         {
             "type": 1,
@@ -7291,12 +7285,6 @@
             "rating": 1
         }
     ],
-    "nekton capital": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "nela london": [
         {
             "type": 1,
@@ -7448,12 +7436,6 @@
         }
     ],
     "nemesis asset management": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "nemesis bidco": [
         {
             "type": 1,
             "rating": 1
@@ -11101,12 +11083,6 @@
             "rating": 2
         }
     ],
-    "new mark advisors": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "new mas bazar": [
         {
             "type": 1,
@@ -11963,12 +11939,6 @@
             "rating": 1
         }
     ],
-    "new york care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "new york chicken": [
         {
             "type": 1,
@@ -12814,6 +12784,12 @@
         }
     ],
     "newholme dental practice": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "newhouse farming": [
         {
             "type": 1,
             "rating": 1
@@ -15691,6 +15667,12 @@
             "rating": 1
         }
     ],
+    "nichols": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "nicholson & co": [
         {
             "type": 1,
@@ -17504,12 +17486,6 @@
         }
     ],
     "nirvana squared": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "nirwell": [
         {
             "type": 1,
             "rating": 1
@@ -21745,11 +21721,13 @@
             "rating": 1
         }
     ],
-    "northampton church of christ": [
+    "northam surgery": [
         {
-            "type": 2,
+            "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "northampton church of christ": [
         {
             "type": 1,
             "rating": 1
@@ -21757,6 +21735,10 @@
         {
             "type": 11,
             "rating": 2
+        },
+        {
+            "type": 2,
+            "rating": 1
         }
     ],
     "northampton free school trust": [
@@ -23789,13 +23771,19 @@
             "rating": 1
         }
     ],
+    "nous for your house": [
+        {
+            "type": 7,
+            "rating": 1
+        }
+    ],
     "nous": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -24436,12 +24424,6 @@
         }
     ],
     "novo tech solutions": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "novo technologies": [
         {
             "type": 1,
             "rating": 1

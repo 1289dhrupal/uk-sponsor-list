@@ -159,6 +159,12 @@
             "rating": 1
         }
     ],
+    "il posto": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "iztuzu": [
         {
             "type": 1,
@@ -1366,6 +1372,12 @@
         }
     ],
     "ib property commercial investment": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ib property developer": [
         {
             "type": 1,
             "rating": 1
@@ -4353,6 +4365,12 @@
             "rating": 1
         }
     ],
+    "igofarx": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "igophysio": [
         {
             "type": 1,
@@ -4379,16 +4397,16 @@
     ],
     "igreja batista em missao": [
         {
-            "type": 2,
-            "rating": 1
+            "type": 10,
+            "rating": 2
         },
         {
             "type": 11,
             "rating": 2
         },
         {
-            "type": 10,
-            "rating": 2
+            "type": 2,
+            "rating": 1
         }
     ],
     "igrid technology consulting": [
@@ -5092,12 +5110,6 @@
         }
     ],
     "ile obe": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ilearn international": [
         {
             "type": 1,
             "rating": 1
@@ -5826,12 +5838,6 @@
         }
     ],
     "imagine cruising": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "imagine draughting": [
         {
             "type": 1,
             "rating": 1
@@ -6835,6 +6841,12 @@
         {
             "type": 1,
             "rating": 1
+        }
+    ],
+    "impatient productions": [
+        {
+            "type": 4,
+            "rating": 2
         }
     ],
     "impax asset management": [
@@ -10604,6 +10616,12 @@
         }
     ],
     "infinity furnishing": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "infinity innovations": [
         {
             "type": 1,
             "rating": 1
@@ -16879,16 +16897,6 @@
             "rating": 1
         }
     ],
-    "international hospitals": [
-        {
-            "type": 4,
-            "rating": 2
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "international house belfast": [
         {
             "type": 1,
@@ -17939,29 +17947,23 @@
             "rating": 1
         }
     ],
-    "intrade consultant": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "intradiem": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
     "intrado solutions": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -18305,13 +18307,19 @@
             "rating": 1
         }
     ],
-    "invasystems": [
+    "inmode": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "invasystems": [
         {
             "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -21252,6 +21260,12 @@
         }
     ],
     "isgen": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ish healthcare": [
         {
             "type": 1,
             "rating": 1

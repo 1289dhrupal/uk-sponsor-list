@@ -771,12 +771,6 @@
             "rating": 1
         }
     ],
-    "a city law firm": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "a class nursery": [
         {
             "type": 1,
@@ -2126,12 +2120,6 @@
         }
     ],
     "a&b ansari": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "a&b building & maintenance": [
         {
             "type": 1,
             "rating": 1
@@ -4883,12 +4871,6 @@
             "rating": 1
         }
     ],
-    "aaa hospitality": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "aaa investment house": [
         {
             "type": 1,
@@ -6024,16 +6006,6 @@
         }
     ],
     "aas kebabs & shawarma": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "aas mid-cap branch": [
-        {
-            "type": 5,
-            "rating": 1
-        },
         {
             "type": 1,
             "rating": 1
@@ -7639,13 +7611,19 @@
             "rating": 1
         }
     ],
-    "abc international bank": [
+    "abc houseware": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "abc international bank": [
         {
             "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -11465,12 +11443,6 @@
             "rating": 1
         }
     ],
-    "accura resourcing": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "accuracast": [
         {
             "type": 1,
@@ -11656,6 +11628,12 @@
         }
     ],
     "ace fleet": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ace fuels": [
         {
             "type": 1,
             "rating": 1
@@ -15395,6 +15373,12 @@
             "rating": 1
         }
     ],
+    "addlux": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "addqual": [
         {
             "type": 1,
@@ -17807,12 +17791,6 @@
             "rating": 1
         }
     ],
-    "advantix": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "advanz pharma": [
         {
             "type": 5,
@@ -19074,6 +19052,12 @@
         }
     ],
     "af management": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "af managment bon pan asian": [
         {
             "type": 1,
             "rating": 1
@@ -20826,6 +20810,12 @@
         }
     ],
     "agendi": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "agent foundry": [
         {
             "type": 1,
             "rating": 1
@@ -24119,6 +24109,12 @@
             "rating": 1
         }
     ],
+    "airlie medical practice": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "airline cafe excel": [
         {
             "type": 1,
@@ -24948,12 +24944,6 @@
         }
     ],
     "ajb international": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ajd contractors": [
         {
             "type": 1,
             "rating": 1
@@ -28399,12 +28389,6 @@
             "rating": 1
         }
     ],
-    "alaraby television network": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "alarian": [
         {
             "type": 1,
@@ -30349,10 +30333,6 @@
     ],
     "alfa laval": [
         {
-            "type": 5,
-            "rating": 1
-        },
-        {
             "type": 1,
             "rating": 1
         }
@@ -31298,12 +31278,6 @@
         },
         {
             "type": 5,
-            "rating": 1
-        }
-    ],
-    "align-alytics": [
-        {
-            "type": 1,
             "rating": 1
         }
     ],
@@ -33532,12 +33506,6 @@
         }
     ],
     "alliss convenience store": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "allite enterprises": [
         {
             "type": 1,
             "rating": 1
@@ -39157,12 +39125,6 @@
             "rating": 1
         }
     ],
-    "amh business consultants t/a-amh construction": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "amh family enterprise": [
         {
             "type": 1,
@@ -40381,6 +40343,12 @@
             "rating": 1
         }
     ],
+    "ample legal": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "ample mortgages": [
         {
             "type": 1,
@@ -40389,7 +40357,7 @@
     ],
     "ampleforth abbey and college": [
         {
-            "type": 2,
+            "type": 1,
             "rating": 1
         },
         {
@@ -40397,7 +40365,7 @@
             "rating": 2
         },
         {
-            "type": 1,
+            "type": 2,
             "rating": 1
         },
         {
@@ -41589,21 +41557,21 @@
     ],
     "anasuria hibiscus": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
     "anasuria operating company": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -43222,12 +43190,6 @@
         }
     ],
     "angels caring care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "angels child care": [
         {
             "type": 1,
             "rating": 1
@@ -45967,11 +45929,11 @@
     ],
     "anywhereworks": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -50289,6 +50251,12 @@
             "rating": 1
         }
     ],
+    "arborcraft furniture": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "arborea": [
         {
             "type": 1,
@@ -50322,12 +50290,6 @@
     "arbrack farming co": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "arbroath football club": [
-        {
-            "type": 12,
             "rating": 1
         }
     ],
@@ -50380,6 +50342,12 @@
         }
     ],
     "arc & sons holdings": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "arc u k systems": [
         {
             "type": 1,
             "rating": 1
@@ -51474,18 +51442,6 @@
         }
     ],
     "arclid farm": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "arcm": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "anand george s indian kitchen": [
         {
             "type": 1,
             "rating": 1
@@ -55807,19 +55763,13 @@
             "rating": 1
         }
     ],
-    "artlist": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "artlogic media": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -58155,12 +58105,6 @@
             "rating": 1
         }
     ],
-    "ashcombe park cricket club": [
-        {
-            "type": 12,
-            "rating": 1
-        }
-    ],
     "ashcourt": [
         {
             "type": 1,
@@ -60421,12 +60365,6 @@
             "rating": 1
         }
     ],
-    "aspect exhibitions": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "aspect healthcare": [
         {
             "type": 1,
@@ -62639,12 +62577,6 @@
             "rating": 1
         }
     ],
-    "astutis": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "astwood bank cricket club": [
         {
             "type": 12,
@@ -63176,6 +63108,12 @@
         }
     ],
     "atc holdings": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "atc initiative": [
         {
             "type": 1,
             "rating": 1
@@ -64490,6 +64428,12 @@
         }
     ],
     "atmosair": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "atmosfuture": [
         {
             "type": 1,
             "rating": 1
@@ -69325,11 +69269,11 @@
     ],
     "avon cosmetics": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -70271,6 +70215,18 @@
             "rating": 1
         }
     ],
+    "axcel hospitality edinburgh": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "axcel hospitality inverness": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "axcel hospitality management": [
         {
             "type": 1,
@@ -70416,6 +70372,12 @@
         }
     ],
     "axicom": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "axiell alm": [
         {
             "type": 1,
             "rating": 1
@@ -71699,12 +71661,6 @@
             "rating": 1
         }
     ],
-    "aza energy solutions": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "aza homeimprovement": [
         {
             "type": 1,
@@ -72474,12 +72430,6 @@
         }
     ],
     "a to z insurance": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "amigos burgers and shakes": [
         {
             "type": 1,
             "rating": 1
@@ -73508,6 +73458,12 @@
         }
     ],
     "ali baba": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "amigos burgers and shakes": [
         {
             "type": 1,
             "rating": 1

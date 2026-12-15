@@ -6427,12 +6427,6 @@
             "rating": 1
         }
     ],
-    "kaya advisory": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "kaya intelligence": [
         {
             "type": 1,
@@ -7044,12 +7038,6 @@
         }
     ],
     "kcdent": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "kch exports": [
         {
             "type": 1,
             "rating": 1
@@ -15303,6 +15291,12 @@
             "rating": 1
         }
     ],
+    "kirby cattle": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "kirby engineering": [
         {
             "type": 5,
@@ -16058,12 +16052,6 @@
         }
     ],
     "kiyu trading": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "kizazi": [
         {
             "type": 1,
             "rating": 1
@@ -19190,12 +19178,6 @@
         }
     ],
     "konark instruments & control system": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "konastone healthcare": [
         {
             "type": 1,
             "rating": 1
@@ -22659,12 +22641,6 @@
             "rating": 1
         }
     ],
-    "kuku piri piri": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "kuku s fabrics": [
         {
             "type": 1,
@@ -23798,16 +23774,6 @@
         }
     ],
     "kyobo life london office": [
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "kyocera avx components": [
         {
             "type": 5,
             "rating": 1
