@@ -2155,12 +2155,6 @@
             "rating": 1
         }
     ],
-    "j w shopfitting": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "j y hygiene supplies": [
         {
             "type": 1,
@@ -10207,6 +10201,12 @@
             "rating": 1
         }
     ],
+    "jj supply": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "jj traders": [
         {
             "type": 1,
@@ -16122,6 +16122,10 @@
         }
     ],
     "jura pentium": [
+        {
+            "type": 5,
+            "rating": 1
+        },
         {
             "type": 1,
             "rating": 1

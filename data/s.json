@@ -16953,6 +16953,12 @@
             "rating": 1
         }
     ],
+    "slim chickens": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "sc johnson professional": [
         {
             "type": 5,
@@ -30343,6 +30349,16 @@
             "rating": 1
         }
     ],
+    "shepherd compello": [
+        {
+            "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "shepherd foods london": [
         {
             "type": 1,
@@ -31153,13 +31169,19 @@
             "rating": 1
         }
     ],
-    "shift technology": [
+    "shift s consulting": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "shift technology": [
         {
             "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -63427,12 +63449,6 @@
             "rating": 1
         }
     ],
-    "ssrm technologies": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "ssrn supplies": [
         {
             "type": 1,
@@ -70591,12 +70607,6 @@
             "rating": 1
         }
     ],
-    "stepping stones matthew and michael healthcare": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "stepping stones nursery school": [
         {
             "type": 1,
@@ -74176,12 +74186,6 @@
             "type": 5,
             "rating": 1
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "streat 87": [
         {
             "type": 1,
             "rating": 1
@@ -85705,12 +85709,6 @@
             "rating": 1
         }
     ],
-    "sykes capital": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sykes seafood": [
         {
             "type": 5,
@@ -86168,12 +86166,6 @@
     "synchronicity earth": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "synchrosity": [
-        {
-            "type": 3,
             "rating": 1
         }
     ],

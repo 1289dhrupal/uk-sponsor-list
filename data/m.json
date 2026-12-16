@@ -12253,6 +12253,16 @@
             "rating": 2
         }
     ],
+    "manychat": [
+        {
+            "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "manypets": [
         {
             "type": 1,
@@ -14056,12 +14066,6 @@
         }
     ],
     "marisco medical practice": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "mariso holding": [
         {
             "type": 1,
             "rating": 1
@@ -17044,6 +17048,10 @@
         }
     ],
     "masjid al-humera": [
+        {
+            "type": 11,
+            "rating": 2
+        },
         {
             "type": 2,
             "rating": 1
@@ -22211,6 +22219,12 @@
             "rating": 1
         }
     ],
+    "mcmart global": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "mcmenon engineering": [
         {
             "type": 1,
@@ -26134,12 +26148,6 @@
         }
     ],
     "melbrid": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "melburay": [
         {
             "type": 1,
             "rating": 1
@@ -34195,12 +34203,6 @@
             "rating": 1
         }
     ],
-    "millennium mini market": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "millennium support": [
         {
             "type": 1,
@@ -38757,12 +38759,6 @@
             "rating": 1
         }
     ],
-    "mka advisory": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "mka smart trading": [
         {
             "type": 1,
@@ -40740,6 +40736,12 @@
     "moddershall cricket club": [
         {
             "type": 12,
+            "rating": 1
+        }
+    ],
+    "mode economics": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -52956,6 +52958,12 @@
         }
     ],
     "muller martini": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "muller property": [
         {
             "type": 1,
             "rating": 1

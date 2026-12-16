@@ -5297,6 +5297,12 @@
             "rating": 1
         }
     ],
+    "camden residential care home": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "camden road supermarket": [
         {
             "type": 1,
@@ -14788,12 +14794,6 @@
         }
     ],
     "cavu aerospace tech": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "cavu caledonia": [
         {
             "type": 1,
             "rating": 1
@@ -26335,6 +26335,12 @@
             "rating": 1
         }
     ],
+    "chinta kent": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "chinti and parker": [
         {
             "type": 1,
@@ -26936,6 +26942,12 @@
         }
     ],
     "chokhi dhani private": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "chokshi": [
         {
             "type": 1,
             "rating": 1
@@ -31179,11 +31191,11 @@
     ],
     "city executive consultants": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -36020,12 +36032,6 @@
         }
     ],
     "cloud aiops consulting": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "cloud analytics": [
         {
             "type": 1,
             "rating": 1
@@ -47796,7 +47802,7 @@
     "cord technologies": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "cordbyte": [
@@ -48166,12 +48172,6 @@
             "type": 5,
             "rating": 1
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "corenet tech": [
         {
             "type": 1,
             "rating": 1
@@ -52336,12 +52336,6 @@
         }
     ],
     "craigley farms": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "craigmhor lodge hotel": [
         {
             "type": 1,
             "rating": 1
@@ -58003,12 +57997,6 @@
             "rating": 1
         }
     ],
-    "culinary arts": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "cullen grummitt & roe": [
         {
             "type": 9,
@@ -58267,7 +58255,7 @@
             "rating": 1
         }
     ],
-    "cumbernauld holdings": [
+    "cumbernauld retail": [
         {
             "type": 1,
             "rating": 1

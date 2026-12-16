@@ -267,12 +267,6 @@
             "rating": 1
         }
     ],
-    "dalshannon farm indian restaurant": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "duo chef s": [
         {
             "type": 1,
@@ -3664,6 +3658,12 @@
         }
     ],
     "danish young women s christian association in london": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "daniyal halal meats & groceries": [
         {
             "type": 1,
             "rating": 1
@@ -29371,11 +29371,11 @@
     ],
     "duffel technology": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],

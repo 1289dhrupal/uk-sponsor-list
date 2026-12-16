@@ -1057,6 +1057,12 @@
             "rating": 1
         }
     ],
+    "n&s consultants": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "n&s developments": [
         {
             "type": 1,
@@ -1064,6 +1070,12 @@
         }
     ],
     "n&s fresh 4": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "n&v automotive": [
         {
             "type": 1,
             "rating": 1
@@ -1163,19 +1175,13 @@
             "rating": 1
         }
     ],
-    "n k f industries": [
-        {
-            "type": 3,
-            "rating": 3
-        }
-    ],
     "n m rothschild & sons": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],

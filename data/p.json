@@ -10195,12 +10195,6 @@
             "rating": 1
         }
     ],
-    "payroll sorted": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "pays": [
         {
             "type": 1,
@@ -15269,6 +15263,12 @@
             "rating": 1
         }
     ],
+    "perth islamic society": [
+        {
+            "type": 2,
+            "rating": 1
+        }
+    ],
     "perth physio clinic": [
         {
             "type": 1,
@@ -15822,7 +15822,7 @@
     "petmere": [
         {
             "type": 3,
-            "rating": 3
+            "rating": 1
         }
     ],
     "petplusu": [
@@ -19006,6 +19006,12 @@
         }
     ],
     "physio healing hands": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "physio health therapy": [
         {
             "type": 1,
             "rating": 1
@@ -24564,6 +24570,10 @@
     "plugin boutique": [
         {
             "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
             "rating": 1
         }
     ],
@@ -31872,12 +31882,6 @@
         }
     ],
     "premium tours": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "premkumar thurairajah": [
         {
             "type": 1,
             "rating": 1

@@ -159,12 +159,6 @@
             "rating": 1
         }
     ],
-    "elaichi tandoori": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "esquires coffee": [
         {
             "type": 1,
@@ -8503,6 +8497,12 @@
             "rating": 1
         }
     ],
+    "edwardian": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "edwards & ross pallets": [
         {
             "type": 1,
@@ -8600,6 +8600,12 @@
         }
     ],
     "edyn": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ee structures": [
         {
             "type": 1,
             "rating": 1
@@ -12880,12 +12886,6 @@
         }
     ],
     "elite alloy repairs": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "elite automotive": [
         {
             "type": 1,
             "rating": 1
@@ -30351,12 +30351,6 @@
         {
             "type": 4,
             "rating": 2
-        }
-    ],
-    "exchange house": [
-        {
-            "type": 1,
-            "rating": 1
         }
     ],
     "exchanging": [

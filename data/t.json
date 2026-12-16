@@ -5405,12 +5405,6 @@
             "rating": 1
         }
     ],
-    "taj bar & kitchen": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "taj biggar": [
         {
             "type": 1,
@@ -11902,12 +11896,6 @@
     "techno goods": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "techno gulf 15269387": [
-        {
-            "type": 3,
             "rating": 1
         }
     ],
@@ -19199,6 +19187,12 @@
             "rating": 1
         }
     ],
+    "the baxter house counselling": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the bay ce school": [
         {
             "type": 1,
@@ -21007,19 +21001,7 @@
             "rating": 2
         }
     ],
-    "the care staff consulting": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the careers & enterprise company": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "the caring company rutland": [
         {
             "type": 1,
             "rating": 1
@@ -29005,6 +28987,12 @@
             "rating": 1
         }
     ],
+    "the lamb inn crawley": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the lan official": [
         {
             "type": 1,
@@ -30692,12 +30680,6 @@
         }
     ],
     "the meem furnishing company": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "the meeting bar & restaurant": [
         {
             "type": 1,
             "rating": 1
@@ -37153,12 +37135,6 @@
             "rating": 1
         }
     ],
-    "the social innovation partnership": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "the social investment consultancy": [
         {
             "type": 1,
@@ -40083,13 +40059,19 @@
             "rating": 1
         }
     ],
+    "the word agency": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "the word house christian ministries": [
         {
-            "type": 10,
+            "type": 11,
             "rating": 2
         },
         {
-            "type": 11,
+            "type": 10,
             "rating": 2
         },
         {
@@ -47413,6 +47395,16 @@
             "rating": 1
         }
     ],
+    "toho europe": [
+        {
+            "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "toi & moi": [
         {
             "type": 1,
@@ -47611,6 +47603,18 @@
         {
             "type": 1,
             "rating": 1
+        }
+    ],
+    "tollcross garage 1961": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "tollcross medical centre": [
+        {
+            "type": 1,
+            "rating": 4
         }
     ],
     "tollemache minimart": [
@@ -51938,6 +51942,10 @@
         }
     ],
     "trade republic bank gmbh - london branch": [
+        {
+            "type": 5,
+            "rating": 1
+        },
         {
             "type": 1,
             "rating": 1
@@ -59578,6 +59586,16 @@
         },
         {
             "type": 1,
+            "rating": 1
+        }
+    ],
+    "tungsten automation northern ireland": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
             "rating": 1
         }
     ],

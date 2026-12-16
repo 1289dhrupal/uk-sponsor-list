@@ -10625,12 +10625,6 @@
             "rating": 1
         }
     ],
-    "lenore care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "lenore specialist care": [
         {
             "type": 1,
@@ -13667,11 +13661,11 @@
     ],
     "lifeline network": [
         {
-            "type": 10,
+            "type": 11,
             "rating": 2
         },
         {
-            "type": 11,
+            "type": 10,
             "rating": 2
         },
         {

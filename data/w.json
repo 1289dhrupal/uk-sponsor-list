@@ -1262,7 +1262,7 @@
     "w h brakspear & sons": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "w h burdess chemists": [
@@ -7376,12 +7376,6 @@
     "well care 24/7": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "well co engineering automation": [
-        {
-            "type": 3,
             "rating": 1
         }
     ],
@@ -15514,6 +15508,12 @@
         }
     ],
     "wimbledon preschool willows": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "wimbledon school of english": [
         {
             "type": 1,
             "rating": 1
