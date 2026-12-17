@@ -781,7 +781,7 @@
     ],
     "ubisoft reflections": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -819,7 +819,7 @@
     ],
     "ubs ag": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -943,7 +943,7 @@
     ],
     "uchimura": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -1141,7 +1141,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -1283,7 +1283,7 @@
     ],
     "uganda croydon catholic community uccc": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -1887,7 +1887,7 @@
     ],
     "ullah isa trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -2641,7 +2641,7 @@
     ],
     "umm ul qura foundation cio": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -2655,7 +2655,7 @@
     ],
     "ummah appeal": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -3359,7 +3359,7 @@
     ],
     "unicredit bank gmbh london branch": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -3559,7 +3559,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -3693,7 +3693,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -3853,7 +3853,7 @@
     ],
     "uniper": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -3893,7 +3893,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -4441,7 +4441,7 @@
     ],
     "unisys": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -4513,7 +4513,7 @@
     ],
     "unite": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -4723,7 +4723,7 @@
     ],
     "united christian broadcasters": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -5529,7 +5529,7 @@
     ],
     "unity for integration project": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -6081,7 +6081,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -6469,7 +6469,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -6505,7 +6505,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -7119,7 +7119,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -7327,7 +7327,7 @@
     ],
     "untha": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -7359,7 +7359,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -7993,7 +7993,7 @@
     ],
     "uptake strategies": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -8453,7 +8453,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8695,7 +8695,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -8826,6 +8826,12 @@
         }
     ],
     "urs choice": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ursj": [
         {
             "type": 1,
             "rating": 1
@@ -9416,12 +9422,6 @@
         }
     ],
     "utmost international holdings": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "utmost life and pensions": [
         {
             "type": 1,
             "rating": 1

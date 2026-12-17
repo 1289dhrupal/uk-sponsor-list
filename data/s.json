@@ -551,7 +551,7 @@
     ],
     "swagelok central": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -1331,7 +1331,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -5075,7 +5075,7 @@
     ],
     "sa3": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -5835,7 +5835,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -5903,13 +5903,13 @@
     ],
     "sacred space foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "sacro": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -5919,7 +5919,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -6083,7 +6083,7 @@
     ],
     "sadqatul jariyah": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -6505,7 +6505,7 @@
     ],
     "safe-door industries": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -6685,7 +6685,7 @@
     ],
     "saferad": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -6983,18 +6983,6 @@
             "rating": 1
         }
     ],
-    "safi nw": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "sopna tandoori restaurant": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "safi auto": [
         {
             "type": 1,
@@ -7021,7 +7009,7 @@
     ],
     "safi technologies": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -7155,7 +7143,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -7761,7 +7749,7 @@
     ],
     "sahil project": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8345,7 +8333,7 @@
     ],
     "saifi foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -9449,7 +9437,7 @@
     ],
     "salesforce": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -9675,7 +9663,7 @@
     ],
     "salisbury cathedral school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -10447,7 +10435,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -10505,7 +10493,7 @@
     ],
     "samaritan s purse international": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -10659,7 +10647,7 @@
     ],
     "sameera foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -11693,7 +11681,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -12307,7 +12295,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -13095,7 +13083,7 @@
     ],
     "sant baba joginder singh ji domeli charitable trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -13131,7 +13119,7 @@
     ],
     "sant ishar singh charitable trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -13263,7 +13251,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -14865,7 +14853,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -15633,7 +15621,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -15653,7 +15641,7 @@
     ],
     "save the world club": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -15675,7 +15663,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -16189,7 +16177,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -17371,7 +17359,7 @@
     ],
     "scargill movement": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -17703,7 +17691,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -18051,7 +18039,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -18851,7 +18839,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -19181,7 +19169,7 @@
     ],
     "scottish wildlife trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -19203,7 +19191,7 @@
     ],
     "scottishpower": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -19383,7 +19371,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -19787,19 +19775,13 @@
             "rating": 1
         }
     ],
-    "sdi private": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sdip holdings": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -20145,7 +20127,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -20427,7 +20409,7 @@
     ],
     "seah wind": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -21673,7 +21655,7 @@
     ],
     "sedamyl": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -21723,7 +21705,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -22531,7 +22513,7 @@
     ],
     "select property": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -23679,7 +23661,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -24553,7 +24535,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -24685,7 +24667,7 @@
     ],
     "servant trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -24699,7 +24681,7 @@
     ],
     "servants of the word": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -24743,7 +24725,7 @@
     ],
     "serve365": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -25507,7 +25489,7 @@
     ],
     "seven spikes relief foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -25615,7 +25597,7 @@
     ],
     "sevenoaks school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -25683,7 +25665,7 @@
     ],
     "severfield commercial & industrial": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -26489,7 +26471,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         }
     ],
@@ -27303,7 +27285,7 @@
     ],
     "shahforan mosque and islamic education centre trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -27869,7 +27851,7 @@
     ],
     "shalom media": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -28441,7 +28423,7 @@
     ],
     "shanti dham": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -28499,7 +28481,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -28801,7 +28783,7 @@
     ],
     "sharegain": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],
@@ -29211,7 +29193,7 @@
     ],
     "shattered lives": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -29913,7 +29895,7 @@
     ],
     "shehzadi sultan ark trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -29961,7 +29943,7 @@
     ],
     "sheiling school thornbury": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -30081,7 +30063,7 @@
     ],
     "shell international": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -30143,7 +30125,7 @@
     ],
     "shelter community": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -30551,13 +30533,13 @@
     ],
     "sherborne preparatory school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "sherborne school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -30567,7 +30549,7 @@
     ],
     "sherborne school for girls": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -31471,7 +31453,7 @@
     ],
     "shine international": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -32097,7 +32079,7 @@
     ],
     "shiva cultural and community centre": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33055,7 +33037,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33213,7 +33195,7 @@
     ],
     "show racism the red card": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -33287,7 +33269,7 @@
     ],
     "shpresa programme": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33497,7 +33479,7 @@
     ],
     "shree jalaram seva trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33781,7 +33763,7 @@
     ],
     "shree swaminarayan mandir bhuj": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33825,7 +33807,7 @@
     ],
     "shree swaminarayan sidhant sajivan mandal london": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33871,7 +33853,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -34249,7 +34231,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34351,7 +34333,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34421,7 +34403,7 @@
     ],
     "shri venkateswara balaji temple of": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34655,7 +34637,7 @@
     ],
     "shul in the park scotland": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -35695,7 +35677,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -35893,7 +35875,7 @@
     ],
     "sight for life": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -37273,7 +37255,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -37685,6 +37667,12 @@
             "rating": 1
         }
     ],
+    "silvi it": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "silvia london": [
         {
             "type": 1,
@@ -37835,7 +37823,7 @@
     ],
     "simeon care for the elderly": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -37947,7 +37935,7 @@
     ],
     "simmons & simmons": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -37985,7 +37973,7 @@
     ],
     "simnet outreach ministries": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -38131,7 +38119,7 @@
     ],
     "simona peak pipe systems": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -38189,7 +38177,7 @@
     ],
     "simple christianity": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -39361,7 +39349,7 @@
     ],
     "singh sabha gurdwara": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -39671,7 +39659,7 @@
     ],
     "sinolingua london": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -39789,7 +39777,7 @@
     ],
     "sion catholic community for evangelism": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -40261,7 +40249,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -40315,7 +40303,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -40461,7 +40449,7 @@
     ],
     "sisters of the holy family of bordeaux": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -40929,7 +40917,7 @@
     ],
     "six & flow": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],
@@ -40969,7 +40957,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -41031,7 +41019,7 @@
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],
@@ -41775,7 +41763,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -41865,7 +41853,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -42001,7 +41989,7 @@
     ],
     "skelmersdale baptist church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -42069,7 +42057,7 @@
     ],
     "skf u k": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -42871,7 +42859,7 @@
     ],
     "sky positive minds": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -43290,6 +43278,12 @@
         }
     ],
     "skylight ipv": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "skylight travel": [
         {
             "type": 1,
             "rating": 1
@@ -43799,7 +43793,7 @@
     ],
     "slaughter and may": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -44799,7 +44793,7 @@
     ],
     "small world nursery": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -45077,7 +45071,7 @@
     ],
     "smart citizen charitable foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -45847,7 +45841,7 @@
     ],
     "smart women cic": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -46103,7 +46097,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -46275,7 +46269,7 @@
     ],
     "smartrental reino unido": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -47811,7 +47805,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -49019,7 +49013,7 @@
     ],
     "social organisation for unity and leisure": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -49041,7 +49035,7 @@
     ],
     "social promotions t/a popsa": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -49073,7 +49067,7 @@
     ],
     "social unity foundation of innovation sufi trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -49095,6 +49089,12 @@
             "rating": 1
         }
     ],
+    "socialed": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "socialist international": [
         {
             "type": 1,
@@ -49109,7 +49109,7 @@
     ],
     "sociedad iberica de construcciones electricas s a": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -49239,7 +49239,7 @@
     ],
     "society of saint pius x": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -49257,7 +49257,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -49341,7 +49341,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -50145,7 +50145,7 @@
     ],
     "sojitz aerospace corporation": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -50159,7 +50159,7 @@
     ],
     "sojitz global finance": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -50455,7 +50455,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         }
     ],
@@ -51813,7 +51813,7 @@
     ],
     "sonardyne international": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -52357,7 +52357,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -52381,7 +52381,7 @@
             "rating": 2
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -52975,7 +52975,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -53083,7 +53083,7 @@
     ],
     "sound roots": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -53317,7 +53317,7 @@
     ],
     "south american mission society ireland": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -53547,6 +53547,12 @@
             "rating": 1
         }
     ],
+    "south east london community energy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "south east london mind": [
         {
             "type": 1,
@@ -53595,7 +53601,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -54135,7 +54141,7 @@
     ],
     "south west youth ministries": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -54289,7 +54295,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -54689,7 +54695,7 @@
     ],
     "southern spars": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -54881,7 +54887,7 @@
     ],
     "southport muslim society": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -57773,7 +57779,7 @@
     ],
     "speyside trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -57843,7 +57849,7 @@
     ],
     "spherea test &": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -58505,7 +58511,7 @@
     ],
     "spicer street church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -58987,7 +58993,7 @@
     ],
     "spirax sarco": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -59529,7 +59535,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -59685,7 +59691,7 @@
     ],
     "sportradar": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -60559,7 +60565,7 @@
     ],
     "sprinklr": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -61785,7 +61791,7 @@
     ],
     "sri guru nanak sikh temple": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -63275,7 +63281,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -63619,7 +63625,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -63651,7 +63657,7 @@
     ],
     "st aldate s church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -63757,7 +63763,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -63939,7 +63945,7 @@
     ],
     "st bede s school trust sussex": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -64049,7 +64055,7 @@
     ],
     "st catherine s school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -64283,7 +64289,7 @@
     ],
     "st ebbe s church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -64433,7 +64439,7 @@
     ],
     "st francis xavier foreign mission society": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -64555,7 +64561,7 @@
     ],
     "st georges weybridge": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -64577,7 +64583,7 @@
     ],
     "st helen bishopsgate parochial church council": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -64661,7 +64667,7 @@
     ],
     "st james and emmanuel": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -64793,7 +64799,7 @@
     ],
     "st john at hackney church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -64869,7 +64875,7 @@
     ],
     "st john s hampton wick": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -65133,7 +65139,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -65173,7 +65179,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -65203,7 +65209,7 @@
     ],
     "st marks coventry": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -65337,7 +65343,7 @@
     ],
     "st mary s school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -65347,7 +65353,7 @@
     ],
     "st mary s school ascot": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -65621,7 +65627,7 @@
     ],
     "st patrick s roman catholic church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -65771,7 +65777,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -65933,7 +65939,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -66183,7 +66189,7 @@
     ],
     "st james s place": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -66227,7 +66233,7 @@
     ],
     "st joseph s hospice hackney": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -66261,7 +66267,7 @@
     ],
     "st luke s trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -66377,7 +66383,7 @@
     ],
     "st thomas church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -66873,7 +66879,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -67451,7 +67457,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -68007,7 +68013,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -69097,7 +69103,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -69135,7 +69141,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         }
     ],
@@ -69287,7 +69293,7 @@
     ],
     "statkraft": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -69977,7 +69983,7 @@
     ],
     "stella s voice": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -70201,7 +70207,7 @@
     ],
     "stemette futures": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -70521,7 +70527,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -71329,7 +71335,7 @@
     ],
     "stichting oxfam international": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -71355,7 +71361,7 @@
     ],
     "stick n step": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -71399,7 +71405,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -71461,7 +71467,7 @@
     ],
     "stikeman elliott": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -71573,7 +71579,7 @@
     ],
     "stirling baptist church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -72701,7 +72707,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -72837,7 +72843,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -72849,7 +72855,7 @@
     ],
     "storck": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -73227,7 +73233,7 @@
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],
@@ -73251,7 +73257,7 @@
     ],
     "stour vale academy trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -73281,7 +73287,7 @@
     ],
     "stover school association": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -73339,7 +73345,7 @@
     ],
     "stowe school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -73353,8 +73359,14 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
+        }
+    ],
+    "stowmarket care": [
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "stowmarket specsavers": [
@@ -73395,7 +73407,7 @@
     ],
     "strabag ag branch": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -73409,7 +73421,7 @@
     ],
     "strabag": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -73585,7 +73597,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -74109,7 +74121,7 @@
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -74305,7 +74317,7 @@
     ],
     "street child united": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -74423,7 +74435,7 @@
     ],
     "strength within me": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -74991,7 +75003,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -75961,7 +75973,7 @@
     ],
     "sturts community trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -76128,6 +76140,12 @@
         }
     ],
     "stylish cargo": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "stylish euro glazing": [
         {
             "type": 1,
             "rating": 1
@@ -76543,7 +76561,7 @@
     ],
     "subsea 7 service company": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -76735,12 +76753,6 @@
             "rating": 1
         }
     ],
-    "success point associate": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "success smart cleaning": [
         {
             "type": 1,
@@ -76909,7 +76921,7 @@
     ],
     "sue ryder care": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -77465,7 +77477,7 @@
     ],
     "sullivan & cromwell": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -77867,7 +77879,7 @@
     ],
     "sumitomo electric wiring systems europe": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -77927,7 +77939,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -77971,7 +77983,7 @@
     ],
     "summer fields school trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -78359,7 +78371,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -79061,7 +79073,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -80423,6 +80435,16 @@
             "rating": 1
         }
     ],
+    "superconducting technologies northern ireland co": [
+        {
+            "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "supercontrol": [
         {
             "type": 1,
@@ -81605,7 +81627,7 @@
     ],
     "surfers against sewage": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -82005,7 +82027,7 @@
     ],
     "survival international charitable trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -82433,7 +82455,7 @@
     ],
     "sustainability development": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -82449,7 +82471,7 @@
     ],
     "sustainable bright": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -82617,7 +82639,7 @@
     ],
     "sutherland digital private": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -82685,7 +82707,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -82875,7 +82897,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -84129,7 +84151,7 @@
     ],
     "sweep london": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -85025,7 +85047,7 @@
     ],
     "swiss finance & property": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -85053,7 +85075,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -85073,7 +85095,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -85463,7 +85485,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -85605,7 +85627,7 @@
     ],
     "syed khawarzami welfare trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -86055,7 +86077,7 @@
     ],
     "symrise": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -86593,7 +86615,7 @@
     ],
     "synod of german-speaking reformed lutheran and united congregations in gb": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -86779,7 +86801,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {

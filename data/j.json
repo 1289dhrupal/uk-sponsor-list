@@ -1463,7 +1463,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -1859,7 +1859,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -2351,6 +2351,12 @@
             "rating": 1
         }
     ],
+    "jab life & pensions": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "jab partners": [
         {
             "type": 1,
@@ -2805,7 +2811,7 @@
     ],
     "jacobs": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -3191,7 +3197,7 @@
     ],
     "jaguar land rover": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -3425,7 +3431,7 @@
     ],
     "jain network": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -3613,19 +3619,13 @@
             "rating": 1
         }
     ],
-    "jakhu builders": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "jakks pacific": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -3739,7 +3739,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -4455,13 +4455,13 @@
     ],
     "jamia islamia islamic & community centre trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "jamia islamia islamic studies centre trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -4471,7 +4471,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -4561,7 +4561,7 @@
     ],
     "jamiatul-ilm wal-huda": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -4595,7 +4595,7 @@
     ],
     "jamieson management scotland": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -4711,7 +4711,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -4923,7 +4923,7 @@
     ],
     "janith homes": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -5065,7 +5065,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -5225,7 +5225,7 @@
     ],
     "japan bank for international cooperation": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -6639,12 +6639,6 @@
             "rating": 1
         }
     ],
-    "jazz construction bedford": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "jazz north": [
         {
             "type": 4,
@@ -6993,7 +6987,7 @@
     ],
     "jcb international europe": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -7319,7 +7313,7 @@
     ],
     "jdr cable systems": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -7483,7 +7477,7 @@
     ],
     "jedidiah": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -7707,7 +7701,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -8189,7 +8183,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -8439,7 +8433,7 @@
     ],
     "jesus deciples community church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8465,7 +8459,7 @@
     ],
     "jesus generation ministries": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8479,7 +8473,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8493,7 +8487,7 @@
     ],
     "jesus house torry aberdeen": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8519,7 +8513,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8555,7 +8549,7 @@
     ],
     "jesus youth": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -8881,7 +8875,7 @@
     ],
     "jewins women2women": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -8909,7 +8903,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8923,7 +8917,7 @@
     ],
     "jewish futures trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -10643,7 +10637,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -11277,7 +11271,7 @@
     ],
     "jnf": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -11521,7 +11515,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -11819,7 +11813,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -11897,7 +11891,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -12251,7 +12245,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -12377,7 +12371,7 @@
     ],
     "johnson & johnson medical": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -13615,7 +13609,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -14133,7 +14127,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -15013,7 +15007,7 @@
     ],
     "jtb europe": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -15051,7 +15045,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -15217,7 +15211,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -15599,7 +15593,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -16389,7 +16383,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -16593,7 +16587,7 @@
     ],
     "justice": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],

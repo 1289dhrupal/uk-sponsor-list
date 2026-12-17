@@ -3583,7 +3583,7 @@
     ],
     "t g u eng": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -4541,7 +4541,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -4668,12 +4668,6 @@
         }
     ],
     "tabtabtab": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "tabula rasa gallery": [
         {
             "type": 1,
             "rating": 1
@@ -5085,7 +5079,7 @@
     ],
     "tahir academy trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -5331,7 +5325,7 @@
     ],
     "taipec": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -5437,7 +5431,7 @@
     ],
     "taj daar-e-madina organisation cio": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -5679,7 +5673,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -7077,7 +7071,7 @@
     ],
     "tangi0": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -8165,7 +8159,7 @@
     ],
     "tashi lhunpo monastery trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8753,7 +8747,7 @@
     ],
     "tata consultancy": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -8831,7 +8825,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -8945,7 +8939,7 @@
     ],
     "tau marketing": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],
@@ -9011,7 +9005,7 @@
     ],
     "taunton school educational charity": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -10487,6 +10481,12 @@
             "rating": 1
         }
     ],
+    "tea people": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "tea resources": [
         {
             "type": 1,
@@ -10519,7 +10519,7 @@
     ],
     "teach a man to fish": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -10529,7 +10529,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -10555,7 +10555,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -11395,7 +11395,7 @@
     ],
     "techary": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -11599,7 +11599,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -11843,7 +11843,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -12813,7 +12813,7 @@
     ],
     "teen ranch scotland": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -12875,7 +12875,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -13258,12 +13258,6 @@
     "tektonix": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "tektronix": [
-        {
-            "type": 5,
             "rating": 1
         }
     ],
@@ -13929,13 +13923,25 @@
             "rating": 1
         }
     ],
+    "teme care": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "teme court residential care home": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "temenos": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -14003,7 +14009,7 @@
     ],
     "temple baptist church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -14871,6 +14877,12 @@
             "rating": 1
         }
     ],
+    "teqnoor": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "teqsys": [
         {
             "type": 1,
@@ -14931,7 +14943,7 @@
     ],
     "teraflow": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -14999,7 +15011,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -15365,7 +15377,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -15807,7 +15819,7 @@
     ],
     "tettenhall college": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -16969,7 +16981,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -17189,7 +17201,7 @@
     ],
     "thames reach charity": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -17807,7 +17819,7 @@
     ],
     "the abbey sutton courtenay": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -18057,7 +18069,7 @@
     ],
     "the aigas trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -18073,7 +18085,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -18093,7 +18105,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -18183,7 +18195,7 @@
     ],
     "the alliance for transatlantic theological training": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -18243,7 +18255,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -18375,7 +18387,7 @@
     ],
     "the anglo-american charity": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -18703,7 +18715,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -19029,7 +19041,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -19133,7 +19145,7 @@
     ],
     "the bart ingredients co": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -19583,7 +19595,7 @@
     ],
     "the bible talks": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -19671,7 +19683,7 @@
     ],
     "the billy graham evangelistic association": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -19899,7 +19911,7 @@
     ],
     "the board of trustees of the tate gallery": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -20223,7 +20235,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -20245,7 +20257,7 @@
     ],
     "the bridge church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -20311,7 +20323,7 @@
     ],
     "the bright morning star prisons and homelessness outreach": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -20393,7 +20405,7 @@
     ],
     "the british institute of international and comparative law": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -20423,7 +20435,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -20437,7 +20449,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -20587,7 +20599,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -20733,7 +20745,7 @@
     ],
     "the c s lewis foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -20861,7 +20873,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -20997,7 +21009,7 @@
     ],
     "the care forum": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -21019,7 +21031,7 @@
     ],
     "the carmelite charitable trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -21225,7 +21237,7 @@
     ],
     "the centre for enterprise markets and ethics": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -21235,7 +21247,7 @@
     ],
     "the centre for justice innovation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -21401,7 +21413,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -21587,7 +21599,7 @@
     ],
     "the children s trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -21645,7 +21657,7 @@
     ],
     "the chisholme institute": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -21741,7 +21753,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -21759,7 +21771,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -22067,7 +22079,7 @@
     ],
     "the cobden centre": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -22251,7 +22263,7 @@
     ],
     "the common good foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -22263,7 +22275,7 @@
     ],
     "the common purpose charitable trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -22295,7 +22307,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -22367,6 +22379,12 @@
         {
             "type": 1,
             "rating": 1
+        }
+    ],
+    "the complete camera company": [
+        {
+            "type": 4,
+            "rating": 2
         }
     ],
     "the complete works alternative education": [
@@ -22715,7 +22733,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -22791,7 +22809,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -23129,7 +23147,7 @@
             "rating": 2
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -23153,7 +23171,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -23177,7 +23195,7 @@
     ],
     "the datakirk": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -23227,7 +23245,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -23435,7 +23453,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -23567,7 +23585,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -23613,7 +23631,7 @@
     ],
     "the donkey sanctuary": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -23977,7 +23995,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -24139,7 +24157,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -24313,7 +24331,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -24337,7 +24355,7 @@
     ],
     "the epaphras trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -24351,7 +24369,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -24531,7 +24549,7 @@
     ],
     "the faith health project": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -24641,7 +24659,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -24667,7 +24685,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -24795,7 +24813,7 @@
     ],
     "the finnish church in london charitable trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -25099,7 +25117,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -25185,7 +25203,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -25357,7 +25375,7 @@
     ],
     "the friends of the penlee cluster": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -25603,7 +25621,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -25847,7 +25865,7 @@
     ],
     "the glencoe trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -25879,7 +25897,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -25953,7 +25971,7 @@
     ],
     "the godolphin and latymer school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -25963,7 +25981,7 @@
     ],
     "the godstowe preparatory school company": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -26063,7 +26081,7 @@
     ],
     "the goodluck and melville charity": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -26135,7 +26153,7 @@
     ],
     "the grain house trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -26375,7 +26393,7 @@
     ],
     "the green team edinburgh & lothians": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -26435,7 +26453,7 @@
     ],
     "the gregory centre for church multiplication": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -26621,7 +26639,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -26834,6 +26852,12 @@
         }
     ],
     "the harrodian school": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the harrow dental practice": [
         {
             "type": 1,
             "rating": 1
@@ -27053,7 +27077,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -27065,7 +27089,7 @@
     ],
     "the heralds trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -27213,7 +27237,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -27313,7 +27337,7 @@
     ],
     "the holy family sisters of the needy": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -27517,7 +27541,7 @@
     ],
     "the howard league for penal reform": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -27725,7 +27749,7 @@
     ],
     "the incorporated bishop s stortford college association": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -27991,7 +28015,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -28085,7 +28109,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -28153,13 +28177,13 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "the islamic diversity centre": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -28193,7 +28217,7 @@
     ],
     "the islington chinese association": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -28289,7 +28313,7 @@
     ],
     "the javan coker foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -28519,7 +28543,7 @@
     ],
     "the kairos initiative": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -28563,7 +28587,7 @@
     ],
     "the karuna trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -28727,7 +28751,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -28737,7 +28761,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -28759,7 +28783,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -29049,7 +29073,7 @@
     ],
     "the lantern community": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -29063,7 +29087,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -29317,7 +29341,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -29353,7 +29377,7 @@
     ],
     "the lifescape project": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -29381,7 +29405,7 @@
     ],
     "the lighthouse church - new malden": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -29705,7 +29729,7 @@
     ],
     "the log cabin charity": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -29961,7 +29985,7 @@
     ],
     "the lord s chosen charistmatic revival ministries": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -29993,7 +30017,7 @@
     ],
     "the loughborough schools foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -30079,7 +30103,7 @@
     ],
     "the machan trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -30237,7 +30261,7 @@
     ],
     "the manchester community and youth project": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -30511,7 +30535,7 @@
     ],
     "the matliwala foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -30578,12 +30602,6 @@
     "the mds global": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "the meat master butchery": [
-        {
-            "type": 3,
             "rating": 1
         }
     ],
@@ -30789,7 +30807,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -30863,7 +30881,7 @@
     ],
     "the midlands international buddhist association in the united kingdom": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -30967,7 +30985,7 @@
     ],
     "the minster fellowship": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -31165,7 +31183,7 @@
     ],
     "the mosque & islamic centre of brent": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -31231,7 +31249,7 @@
     ],
     "the mount camphill community": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -31545,7 +31563,7 @@
     ],
     "the nautical institute": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -31561,7 +31579,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -31659,7 +31677,7 @@
     ],
     "the new of world servers trust fund": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -31853,7 +31871,7 @@
     ],
     "the norinchukin bank": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -31873,7 +31891,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -31915,7 +31933,7 @@
     ],
     "the norwegian church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -32035,7 +32053,7 @@
     ],
     "the oak foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -32185,7 +32203,7 @@
     ],
     "the oikos collective": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -32298,6 +32316,12 @@
         }
     ],
     "the old lodge nursing home": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "the old masters": [
         {
             "type": 1,
             "rating": 1
@@ -32589,7 +32613,7 @@
     ],
     "the oratory schools association": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -32647,7 +32671,7 @@
     ],
     "the orders of st john care trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -32851,7 +32875,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -32863,7 +32887,7 @@
     ],
     "the owls trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -32913,7 +32937,7 @@
     ],
     "the oxford literary and debating union charitable trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -32957,7 +32981,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33249,7 +33273,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33309,7 +33333,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33353,7 +33377,7 @@
     ],
     "the parochial church council of the ecclesiastical parish of st john the baptist locks heath": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33363,7 +33387,7 @@
     ],
     "the parochial church council of the ecclesiastical parish of st john the divine with st james the apostle kennington": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -33397,7 +33421,7 @@
     ],
     "the parochial church council of the ecclesiastical parish of st mary bryanston square with st mark st marylebone": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -33409,7 +33433,7 @@
     ],
     "the parochial church council of the ecclesiastical parish of st mary islington": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -33421,7 +33445,7 @@
     ],
     "the parochial church council of the ecclesiastical parish of st michael le belfrey with st cuthbert york": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33443,7 +33467,7 @@
     ],
     "the parochial church council of the ecclesiastical parish of st philemon toxteth": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33491,7 +33515,7 @@
     ],
     "the parocial church council of all saints ryde": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -33537,7 +33561,7 @@
     ],
     "the pasternak trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -33659,7 +33683,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -33925,7 +33949,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -34465,7 +34489,7 @@
     ],
     "the queen rania foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34633,7 +34657,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34647,7 +34671,7 @@
     ],
     "the ramp": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34715,7 +34739,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -34797,7 +34821,7 @@
     ],
     "the reality of faith and love ministry": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -34939,7 +34963,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34949,7 +34973,7 @@
     ],
     "the redeemed assemblies trust love power centre": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34967,7 +34991,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -34981,7 +35005,7 @@
     ],
     "the redeemed christian christian church of god rccg jubilee christian centre wolverhampton": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35001,7 +35025,7 @@
     ],
     "the redeemed christian church of god rccg living water parish": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35031,7 +35055,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35105,7 +35129,7 @@
     ],
     "the redeemed christian church of god - winners way loughton": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35167,7 +35191,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35193,7 +35217,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -35255,7 +35279,7 @@
     ],
     "the redeemed christian church of god scotland rccg scotland": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35323,7 +35347,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -35435,7 +35459,7 @@
     ],
     "the redeemed christian church of god- kingdom life assembly": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35471,13 +35495,13 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "the redwoods caring foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35549,7 +35573,7 @@
     ],
     "the renewal trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -35977,7 +36001,7 @@
     ],
     "the royal botanic garden edinburgh": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -36057,13 +36081,13 @@
     ],
     "the royal high school gdst": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "the royal hospital of neuro-disability": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -36203,7 +36227,7 @@
     ],
     "the royal united institute": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -36363,7 +36387,7 @@
     ],
     "the salisbury centre scio": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -36415,7 +36439,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -36469,7 +36493,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -36561,13 +36585,13 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "the scottish haitian foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -36577,7 +36601,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -36693,7 +36717,7 @@
     ],
     "the shakespeare globe trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -36753,7 +36777,7 @@
     ],
     "the shepherd s flock international church united kingdom": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -36923,7 +36947,7 @@
     ],
     "the simon community": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -37042,12 +37066,6 @@
         }
     ],
     "the slieve surgery": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "the sloane club management": [
         {
             "type": 1,
             "rating": 1
@@ -37263,7 +37281,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -37347,7 +37365,7 @@
     ],
     "the speedwell trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -37401,7 +37419,7 @@
     ],
     "the spirit life cherubim and seraphim church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -37567,7 +37585,7 @@
     ],
     "the stamford endowed schools": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -37709,7 +37727,7 @@
     ],
     "the story works south": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -37757,7 +37775,7 @@
     ],
     "the streetlife trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -37975,7 +37993,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -38023,7 +38041,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -38093,7 +38111,7 @@
     ],
     "the tank museum": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -38181,7 +38199,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -38373,7 +38391,7 @@
     ],
     "the toronto dominion bank": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -38687,7 +38705,7 @@
     ],
     "the united world college of the atlantic": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -39123,7 +39141,7 @@
     ],
     "the vince hines foundation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -39135,7 +39153,7 @@
     ],
     "the vincentian volunteers": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -39467,13 +39485,13 @@
     ],
     "the well ministries": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "the well sheffield baptist church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -39787,7 +39805,7 @@
     ],
     "the widows empowerment trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -40071,7 +40089,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -40133,7 +40151,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -40275,7 +40293,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -40346,6 +40364,10 @@
         }
     ],
     "the zahra trust": [
+        {
+            "type": 7,
+            "rating": 2
+        },
         {
             "type": 1,
             "rating": 1
@@ -40725,7 +40747,7 @@
     ],
     "theodo": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -41021,7 +41043,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -41081,7 +41103,7 @@
     ],
     "thesunniway": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -42073,7 +42095,7 @@
     ],
     "thomas mills high school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -42323,7 +42345,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -42333,7 +42355,7 @@
     ],
     "thorn security": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -42365,7 +42387,7 @@
     ],
     "thornage hall independent living": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -42459,7 +42481,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -42493,7 +42515,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -43805,7 +43827,7 @@
     ],
     "tibetan sakya trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -43999,7 +44021,7 @@
     ],
     "tide nourish aid charity": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -44119,7 +44141,7 @@
     ],
     "ties and more": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -44383,7 +44405,7 @@
     ],
     "tigh a chomainn camphill": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -44449,7 +44471,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -44909,7 +44931,7 @@
     ],
     "time for god": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -45467,7 +45489,7 @@
     ],
     "tiphereth": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -45617,7 +45639,7 @@
     ],
     "tissot industry": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -45819,7 +45841,7 @@
     ],
     "tithe charitable trust": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -47161,7 +47183,7 @@
     ],
     "today s community church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -47487,7 +47509,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -47985,7 +48007,7 @@
     ],
     "tonbridge school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -48199,7 +48221,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -48327,13 +48349,13 @@
     ],
     "tools for self reliance": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
     "tools for solidarity": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -49857,7 +49879,7 @@
     ],
     "toshiba international europe": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -50341,7 +50363,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -50587,7 +50609,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -50609,7 +50631,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -51215,7 +51237,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -52361,7 +52383,7 @@
     ],
     "trafford domestic abuse": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -52441,7 +52463,7 @@
     ],
     "trailfam": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -52953,7 +52975,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -52995,7 +53017,7 @@
     ],
     "transforming lives for good tlg": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -53395,7 +53417,7 @@
     ],
     "transreport": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -54749,7 +54771,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -54864,12 +54886,6 @@
         }
     ],
     "trevonix technologies": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "trevor barr s butchers and deli": [
         {
             "type": 1,
             "rating": 1
@@ -55575,7 +55591,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -55753,7 +55769,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -56791,7 +56807,7 @@
     ],
     "triumphant church international": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -58091,7 +58107,7 @@
     ],
     "truvi holdings": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],
@@ -58317,7 +58333,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -58537,7 +58553,7 @@
     ],
     "tso sas": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -58621,7 +58637,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -59099,7 +59115,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -59229,7 +59245,7 @@
     ],
     "tui travel": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -59471,7 +59487,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -59779,7 +59795,7 @@
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],
@@ -62097,7 +62113,7 @@
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],

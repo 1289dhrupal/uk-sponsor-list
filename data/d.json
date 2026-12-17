@@ -1105,7 +1105,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -1503,7 +1503,7 @@
     ],
     "da watul islam & eire": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -1689,7 +1689,7 @@
     ],
     "dachser": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -2011,7 +2011,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -2445,7 +2445,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -2459,7 +2459,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -3395,7 +3395,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -3877,7 +3877,7 @@
     ],
     "danwood branch": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -3969,7 +3969,7 @@
     ],
     "dar al-handasah consultants shair & partners": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -4587,7 +4587,7 @@
     ],
     "darul uloom azizia hussainia": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -4602,12 +4602,6 @@
         },
         {
             "type": 2,
-            "rating": 1
-        }
-    ],
-    "darussalam international publications": [
-        {
-            "type": 1,
             "rating": 1
         }
     ],
@@ -5857,7 +5851,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -5875,7 +5869,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -5889,7 +5883,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -7465,12 +7459,6 @@
             "rating": 1
         }
     ],
-    "dcan construction": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "dcapital": [
         {
             "type": 1,
@@ -7491,7 +7479,7 @@
     ],
     "dcc holdings": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -7772,12 +7760,6 @@
         }
     ],
     "ddss": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ddz interiors": [
         {
             "type": 1,
             "rating": 1
@@ -8991,7 +8973,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -9413,7 +9395,7 @@
     ],
     "defence security solutions company": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -10397,19 +10379,13 @@
             "rating": 1
         }
     ],
-    "delphi": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "delphic hse solutions": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -10847,7 +10823,7 @@
             "rating": 2
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -11321,7 +11297,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -11447,7 +11423,7 @@
     ],
     "dennistoun baptist church scio": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -11523,7 +11499,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -11553,7 +11529,7 @@
     ],
     "denstone college": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -11961,7 +11937,7 @@
     ],
     "dentons and middle east legal": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -11975,7 +11951,7 @@
     ],
     "dentons and middle east": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -12167,7 +12143,7 @@
     ],
     "department for energy and net zero": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -13665,7 +13641,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -13729,7 +13705,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -13745,7 +13721,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -13901,7 +13877,7 @@
     ],
     "deutsche pfandbriefbank ag london branch": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -13915,7 +13891,7 @@
     ],
     "deutsche post global mail": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -13929,7 +13905,7 @@
     ],
     "dhl cross-border solutions": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -13953,7 +13929,7 @@
     ],
     "deutsche windtechnik": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -13971,7 +13947,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -14161,7 +14137,7 @@
     ],
     "development aid from people to people": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -14261,7 +14237,7 @@
     ],
     "devi technologies": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -14883,7 +14859,7 @@
     ],
     "dfds seaways": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -15311,7 +15287,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -15349,7 +15325,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -15359,7 +15335,7 @@
     ],
     "dhammakaya north united kingdom": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -15569,7 +15545,7 @@
     ],
     "dhef": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -15775,7 +15751,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -15805,7 +15781,7 @@
     ],
     "dhl": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -15983,7 +15959,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -15999,7 +15975,7 @@
     ],
     "diageo": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -18583,11 +18559,11 @@
     ],
     "dinosaur merchant bank": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -18635,7 +18611,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -18839,7 +18815,7 @@
     ],
     "diorama arts centre": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -19157,7 +19133,7 @@
     ],
     "direct online": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -19455,7 +19431,7 @@
     ],
     "disable training & accommodation": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -20107,7 +20083,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -20991,6 +20967,12 @@
             "rating": 1
         }
     ],
+    "dkd holdings": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "dkfs architects": [
         {
             "type": 1,
@@ -21139,7 +21121,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -22179,7 +22161,7 @@
     ],
     "doctors of the world": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -22537,7 +22519,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -22865,7 +22847,7 @@
     ],
     "dominion prophetic outreach ministries": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -23217,7 +23199,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -23905,7 +23887,7 @@
     ],
     "dorset islamic cultural association": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -23919,7 +23901,7 @@
     ],
     "dorset mind": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -23929,7 +23911,7 @@
     ],
     "dorset opera": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -24589,7 +24571,7 @@
     ],
     "dover college": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -24883,7 +24865,7 @@
     ],
     "downham baptist church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -25175,7 +25157,7 @@
     ],
     "dpi - democratic progress institute": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -26285,7 +26267,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -26365,7 +26347,7 @@
     ],
     "dragados sa branch": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -26473,7 +26455,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -27775,7 +27757,7 @@
     ],
     "drop inn ministries": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -28049,7 +28031,7 @@
     ],
     "drumduan school": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -30327,7 +30309,7 @@
     ],
     "duo operations": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -31755,7 +31737,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -32525,7 +32507,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {

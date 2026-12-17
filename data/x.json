@@ -285,7 +285,7 @@
     ],
     "xad technologies": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -503,7 +503,7 @@
     ],
     "xcelentra financial": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -1310,6 +1310,16 @@
     "xpedent": [
         {
             "type": 1,
+            "rating": 1
+        }
+    ],
+    "xpeng": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
             "rating": 1
         }
     ],

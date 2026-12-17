@@ -45,7 +45,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -516,6 +516,12 @@
         }
     ],
     "vape puffs": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "vaz": [
         {
             "type": 1,
             "rating": 1
@@ -2665,7 +2671,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         }
     ],
@@ -2687,7 +2693,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -2695,7 +2701,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         }
     ],
@@ -2765,7 +2771,7 @@
     ],
     "vanderlande industries united kingdom": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -3945,7 +3951,7 @@
     ],
     "vattenfall wind power": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -4019,7 +4025,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -4215,6 +4221,12 @@
             "rating": 1
         }
     ],
+    "vchems shipping": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "vcl vinters": [
         {
             "type": 1,
@@ -4321,7 +4333,7 @@
     ],
     "vdl steelweld": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         }
     ],
@@ -4423,7 +4435,7 @@
     ],
     "vectone mobile holding": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -6099,7 +6111,7 @@
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -6895,7 +6907,7 @@
             "rating": 1
         },
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         }
     ],
@@ -6969,7 +6981,7 @@
             "rating": 1
         },
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -7293,7 +7305,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -7945,7 +7957,7 @@
     ],
     "viavi solutions": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -7965,7 +7977,7 @@
     ],
     "vibe": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8299,7 +8311,7 @@
     ],
     "victim support ni": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -8355,7 +8367,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -8617,7 +8629,7 @@
     ],
     "victoria s smile": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         }
     ],
@@ -8697,7 +8709,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8707,7 +8719,7 @@
     ],
     "victory family centre glasgow": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8717,7 +8729,7 @@
     ],
     "victory family centre london": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8761,7 +8773,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -8793,7 +8805,7 @@
             "rating": 1
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -9989,7 +10001,7 @@
             "rating": 2
         },
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -10063,7 +10075,7 @@
     ],
     "vineyard 61 church": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -10204,6 +10216,12 @@
         }
     ],
     "vintage aero": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "vintage bentley": [
         {
             "type": 1,
             "rating": 1
@@ -11399,7 +11417,7 @@
     ],
     "vision gospel ministries international": [
         {
-            "type": 10,
+            "type": 7,
             "rating": 2
         },
         {
@@ -11449,7 +11467,7 @@
             "rating": 1
         }
     ],
-    "vision old field equipment": [
+    "vision oil field equipment": [
         {
             "type": 1,
             "rating": 1
@@ -12635,7 +12653,7 @@
     ],
     "vivacity labs": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -13149,7 +13167,7 @@
     ],
     "vke contractors": [
         {
-            "type": 7,
+            "type": 8,
             "rating": 1
         },
         {
@@ -14309,7 +14327,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -14579,7 +14597,7 @@
     ],
     "vorwerk": [
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
@@ -15529,7 +15547,7 @@
     ],
     "vulcan refractories": [
         {
-            "type": 9,
+            "type": 10,
             "rating": 2
         },
         {
@@ -15727,7 +15745,7 @@
             "rating": 1
         },
         {
-            "type": 8,
+            "type": 9,
             "rating": 2
         },
         {
