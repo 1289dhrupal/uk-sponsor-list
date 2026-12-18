@@ -3675,6 +3675,12 @@
             "rating": 1
         }
     ],
+    "nasons farm fresh": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "naspram pharma": [
         {
             "type": 1,
@@ -6149,6 +6155,12 @@
             "rating": 1
         }
     ],
+    "nbs underwriting": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "nbs worldwide": [
         {
             "type": 1,
@@ -8272,6 +8284,12 @@
         }
     ],
     "nest for growing minds": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "nest global": [
         {
             "type": 1,
             "rating": 1
@@ -20113,12 +20131,6 @@
             "rating": 3
         }
     ],
-    "norab properties": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "norac foods": [
         {
             "type": 1,
@@ -20262,6 +20274,16 @@
         }
     ],
     "norddeutscher rundfunk ard german tv and radio london": [
+        {
+            "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "nordea asset management": [
         {
             "type": 5,
             "rating": 1

@@ -3387,6 +3387,12 @@
             "rating": 1
         }
     ],
+    "oddbox delivery": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "oddlygood": [
         {
             "type": 1,
@@ -7852,12 +7858,6 @@
         }
     ],
     "one home store": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "one hotel": [
         {
             "type": 1,
             "rating": 1

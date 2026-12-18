@@ -4885,6 +4885,12 @@
             "rating": 1
         }
     ],
+    "eca education consultancy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "ecancer": [
         {
             "type": 1,
@@ -7112,12 +7118,6 @@
         }
     ],
     "edgbaston investment partners": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "edge care": [
         {
             "type": 1,
             "rating": 1
@@ -11236,6 +11236,12 @@
         }
     ],
     "eldwick law": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ele advanced technologies": [
         {
             "type": 1,
             "rating": 1
@@ -26037,6 +26043,12 @@
             "rating": 1
         }
     ],
+    "euro heating": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "euro it solution": [
         {
             "type": 1,
@@ -26253,6 +26265,10 @@
     ],
     "euro-fitting u k": [
         {
+            "type": 1,
+            "rating": 1
+        },
+        {
             "type": 3,
             "rating": 1
         }
@@ -26453,11 +26469,11 @@
     ],
     "eurofins food testing": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -26660,12 +26676,6 @@
         }
     ],
     "euronova energies": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "euronox": [
         {
             "type": 1,
             "rating": 1

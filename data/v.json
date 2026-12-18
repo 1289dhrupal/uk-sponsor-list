@@ -5771,6 +5771,12 @@
             "rating": 1
         }
     ],
+    "venture life": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "venture lighting europe": [
         {
             "type": 1,
@@ -6815,11 +6821,11 @@
     ],
     "versuni": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -12395,12 +12401,6 @@
         {
             "type": 1,
             "rating": 1
-        }
-    ],
-    "vitalview health": [
-        {
-            "type": 3,
-            "rating": 3
         }
     ],
     "vitaplus": [

@@ -2735,12 +2735,6 @@
             "rating": 1
         }
     ],
-    "gallagher resources": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "gallaher": [
         {
             "type": 5,
@@ -6703,11 +6697,11 @@
     ],
     "general nuclear international": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -14258,6 +14252,12 @@
         }
     ],
     "global marketing logic": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "global markets": [
         {
             "type": 1,
             "rating": 1
@@ -29243,16 +29243,6 @@
             "rating": 1
         }
     ],
-    "guardian north west": [
-        {
-            "type": 8,
-            "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "guardian sells": [
         {
             "type": 1,
@@ -32202,12 +32192,6 @@
         }
     ],
     "gulf richborough service station": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "gurkha 1816": [
         {
             "type": 1,
             "rating": 1

@@ -10461,19 +10461,13 @@
             "rating": 1
         }
     ],
-    "westfield school": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "westfield specialty managing agency": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -12450,6 +12444,12 @@
         }
     ],
     "white paper games": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "white peak dental": [
         {
             "type": 1,
             "rating": 1
@@ -18119,6 +18119,12 @@
             "rating": 1
         }
     ],
+    "wmhc": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "wmk haulage": [
         {
             "type": 1,
@@ -19388,6 +19394,12 @@
         }
     ],
     "woodhall care": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "woodhall park care": [
         {
             "type": 1,
             "rating": 1

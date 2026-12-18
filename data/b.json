@@ -1281,12 +1281,6 @@
             "rating": 1
         }
     ],
-    "b1 civils": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "b1 motor": [
         {
             "type": 1,
@@ -16323,6 +16317,12 @@
             "rating": 1
         }
     ],
+    "berkshire van hire": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "berkuk technology": [
         {
             "type": 1,
@@ -23480,12 +23480,6 @@
         }
     ],
     "bishop fryer": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "bishop": [
         {
             "type": 1,
             "rating": 1
@@ -47488,6 +47482,12 @@
         }
     ],
     "bush pharmacy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "bush vape & convenience": [
         {
             "type": 1,
             "rating": 1
