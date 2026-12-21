@@ -1677,12 +1677,6 @@
             "rating": 1
         }
     ],
-    "m a brothers retail": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "m a butcher london": [
         {
             "type": 1,
@@ -2993,12 +2987,6 @@
             "rating": 1
         }
     ],
-    "m&m fintech": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "m&m karakas properties": [
         {
             "type": 1,
@@ -3748,12 +3736,6 @@
         }
     ],
     "m21 detailing": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "m247": [
         {
             "type": 1,
             "rating": 1
@@ -5113,12 +5095,6 @@
             "rating": 1
         }
     ],
-    "mackrell solicitors": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "macks logistics": [
         {
             "type": 1,
@@ -6413,6 +6389,12 @@
             "rating": 1
         }
     ],
+    "magellan": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "magen financial": [
         {
             "type": 1,
@@ -6455,6 +6437,16 @@
             "rating": 1
         }
     ],
+    "maghreb arabe presse": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
+            "rating": 1
+        }
+    ],
     "maghull cricket club": [
         {
             "type": 12,
@@ -6474,12 +6466,6 @@
         }
     ],
     "magic box toys": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "magic breakfast": [
         {
             "type": 1,
             "rating": 1
@@ -12113,12 +12099,6 @@
             "rating": 1
         }
     ],
-    "mantl": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "mantle care": [
         {
             "type": 1,
@@ -13818,12 +13798,6 @@
         }
     ],
     "marinatex": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "marine capital": [
         {
             "type": 1,
             "rating": 1
@@ -17117,12 +17091,6 @@
             "rating": 1
         }
     ],
-    "mason & carr property management": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "mason & m": [
         {
             "type": 1,
@@ -18094,12 +18062,6 @@
         }
     ],
     "mather avenue surgery": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "mather dairy utensils company": [
         {
             "type": 1,
             "rating": 1
@@ -20042,12 +20004,6 @@
         }
     ],
     "mayfair associates london": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "mayfair bites": [
         {
             "type": 1,
             "rating": 1
@@ -23079,12 +23035,6 @@
             "rating": 1
         }
     ],
-    "meadowside residential care home": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "meadowview care": [
         {
             "type": 1,
@@ -23216,12 +23166,6 @@
         }
     ],
     "meat giant": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "meat kitchen": [
         {
             "type": 1,
             "rating": 1
@@ -26117,12 +26061,6 @@
             "rating": 1
         }
     ],
-    "mela": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "melad takeaway": [
         {
             "type": 1,
@@ -27801,12 +27739,6 @@
             "rating": 1
         }
     ],
-    "meridian medical": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "meridian peoples holdings": [
         {
             "type": 1,
@@ -29009,6 +28941,12 @@
             "rating": 1
         }
     ],
+    "metcloud": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "metcollect": [
         {
             "type": 1,
@@ -29266,12 +29204,6 @@
         }
     ],
     "metmix": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "metomic": [
         {
             "type": 1,
             "rating": 1
@@ -34355,19 +34287,13 @@
             "rating": 1
         }
     ],
-    "millies care and support agency": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "milliken industrials": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -36493,11 +36419,11 @@
     ],
     "mirae asset securities": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -42070,12 +41996,6 @@
         }
     ],
     "momentum ai": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "momentum data": [
         {
             "type": 1,
             "rating": 1
@@ -47937,12 +47857,6 @@
             "rating": 1
         }
     ],
-    "mr & mrs pickles": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "mr & mrs sivathasan ta chick inn village": [
         {
             "type": 1,
@@ -48160,7 +48074,7 @@
     "mr azem gashi and mrs malvina mira": [
         {
             "type": 1,
-            "rating": 1
+            "rating": 4
         }
     ],
     "mr b & friends creative": [
@@ -50477,6 +50391,12 @@
             "rating": 1
         }
     ],
+    "mrs p patel & mrs vanita patel": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "mrs pamela djan": [
         {
             "type": 1,
@@ -51626,6 +51546,12 @@
         }
     ],
     "mss infrastructure": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "mss mobile technology": [
         {
             "type": 1,
             "rating": 1
@@ -56014,12 +55940,6 @@
         }
     ],
     "myers consulting": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "myers fletcher & gordon": [
         {
             "type": 1,
             "rating": 1

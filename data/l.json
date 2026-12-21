@@ -467,12 +467,6 @@
             "rating": 1
         }
     ],
-    "lello s": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "londis - spring lane stores": [
         {
             "type": 1,
@@ -9981,6 +9975,12 @@
             "rating": 1
         }
     ],
+    "leicester hockey club cic": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "leicester kabaddi club": [
         {
             "type": 12,
@@ -12339,6 +12339,10 @@
         {
             "type": 12,
             "rating": 1
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "leyton": [
@@ -13889,12 +13893,6 @@
             "rating": 1
         }
     ],
-    "lifetime training": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "lifetree homecare": [
         {
             "type": 1,
@@ -14474,6 +14472,12 @@
         }
     ],
     "lija catering": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "like architects": [
         {
             "type": 1,
             "rating": 1
@@ -19435,12 +19439,6 @@
             "rating": 1
         }
     ],
-    "llew jones": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "llewelyn healthcare": [
         {
             "type": 1,
@@ -22135,12 +22133,6 @@
             "rating": 1
         }
     ],
-    "london city bond": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "london city bubble tea": [
         {
             "type": 1,
@@ -22945,12 +22937,6 @@
             "rating": 1
         }
     ],
-    "london international mime festival": [
-        {
-            "type": 4,
-            "rating": 2
-        }
-    ],
     "london internet exchange": [
         {
             "type": 1,
@@ -23197,12 +23183,12 @@
     ],
     "london mayfair management": [
         {
-            "type": 1,
-            "rating": 1
-        },
-        {
             "type": 4,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "london media house": [
@@ -26265,6 +26251,16 @@
             "rating": 1
         }
     ],
+    "love ink": [
+        {
+            "type": 4,
+            "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "love lane nursery &pre-school": [
         {
             "type": 1,
@@ -26374,12 +26370,6 @@
         }
     ],
     "love vaping": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "love welcomes": [
         {
             "type": 1,
             "rating": 1
@@ -30786,6 +30776,12 @@
             "type": 1,
             "rating": 1
         },
+        {
+            "type": 4,
+            "rating": 2
+        }
+    ],
+    "lyric theatre ni": [
         {
             "type": 4,
             "rating": 2

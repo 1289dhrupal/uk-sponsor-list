@@ -1323,12 +1323,6 @@
             "rating": 1
         }
     ],
-    "vade media": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "vader sports": [
         {
             "type": 1,
@@ -3161,12 +3155,6 @@
             "rating": 1
         }
     ],
-    "vantage wealth management": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "vantagepoint": [
         {
             "type": 1,
@@ -4932,6 +4920,12 @@
         }
     ],
     "vegas accounting": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "vegas hotel": [
         {
             "type": 1,
             "rating": 1
@@ -10329,19 +10323,13 @@
             "rating": 1
         }
     ],
-    "vinyl factory manufacturing": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "vinyl space": [
         {
-            "type": 1,
+            "type": 12,
             "rating": 1
         },
         {
-            "type": 12,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -10364,12 +10352,6 @@
         }
     ],
     "violet daycare": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "violet hawk": [
         {
             "type": 1,
             "rating": 1
@@ -12125,6 +12107,12 @@
             "rating": 1
         }
     ],
+    "viswas foods ethnic": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "vit - tech": [
         {
             "type": 1,
@@ -13753,12 +13741,6 @@
             "rating": 1
         }
     ],
-    "voice squad": [
-        {
-            "type": 4,
-            "rating": 2
-        }
-    ],
     "voice technologies": [
         {
             "type": 1,
@@ -13894,16 +13876,6 @@
     "volante developments": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "volante global": [
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 5,
             "rating": 1
         }
     ],

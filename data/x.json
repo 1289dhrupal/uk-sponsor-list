@@ -317,19 +317,13 @@
             "rating": 1
         }
     ],
-    "xampla": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "xanadu consultancy": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -1550,12 +1544,6 @@
         }
     ],
     "xrenewable": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "xriba": [
         {
             "type": 1,
             "rating": 1

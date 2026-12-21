@@ -1101,6 +1101,12 @@
             "rating": 1
         }
     ],
+    "udderlicious": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "uddin learning solution": [
         {
             "type": 1,
@@ -1630,6 +1636,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "ukhomephysio": [
         {
             "type": 1,
             "rating": 1
@@ -4120,7 +4132,7 @@
     "unique help": [
         {
             "type": 1,
-            "rating": 4
+            "rating": 1
         }
     ],
     "unique home london": [
@@ -7050,6 +7062,12 @@
     "univerted": [
         {
             "type": 1,
+            "rating": 1
+        }
+    ],
+    "uniview": [
+        {
+            "type": 5,
             "rating": 1
         }
     ],

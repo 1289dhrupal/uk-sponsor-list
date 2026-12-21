@@ -2409,12 +2409,6 @@
             "rating": 1
         }
     ],
-    "r-biopharm rhone": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "r-h-p outreach": [
         {
             "type": 1,
@@ -3434,12 +3428,6 @@
         },
         {
             "type": 2,
-            "rating": 1
-        }
-    ],
-    "radhe foods": [
-        {
-            "type": 1,
             "rating": 1
         }
     ],
@@ -4827,12 +4815,6 @@
             "rating": 1
         }
     ],
-    "raindrops charity u k": [
-        {
-            "type": 7,
-            "rating": 2
-        }
-    ],
     "raindrops consulting": [
         {
             "type": 1,
@@ -4841,11 +4823,11 @@
     ],
     "raine advisors": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -6546,12 +6528,6 @@
         }
     ],
     "ramsey health centre partnership": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ramsey": [
         {
             "type": 1,
             "rating": 1
@@ -11004,12 +10980,6 @@
     "real software systems llc": [
         {
             "type": 5,
-            "rating": 1
-        }
-    ],
-    "real soul food": [
-        {
-            "type": 1,
             "rating": 1
         }
     ],
@@ -15827,12 +15797,6 @@
             "rating": 1
         }
     ],
-    "reliacare": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "reliance ambulance service": [
         {
             "type": 1,
@@ -16306,12 +16270,6 @@
         }
     ],
     "remedy drinks": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "remedy geotechnics": [
         {
             "type": 1,
             "rating": 1
@@ -18405,12 +18363,6 @@
             "rating": 1
         }
     ],
-    "restore technology": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "restore7": [
         {
             "type": 1,
@@ -19254,6 +19206,12 @@
         }
     ],
     "revitalise alpha": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "reviva physio": [
         {
             "type": 1,
             "rating": 1
@@ -20312,20 +20270,6 @@
         }
     ],
     "rhenus high tech": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "rhenus home delivery": [
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 9,
-            "rating": 2
-        },
         {
             "type": 1,
             "rating": 1
@@ -22250,12 +22194,6 @@
         }
     ],
     "right time right place": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "right to care": [
         {
             "type": 1,
             "rating": 1
@@ -26610,12 +26548,6 @@
         }
     ],
     "robert clack school of science": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "robert cullen": [
         {
             "type": 1,
             "rating": 1
@@ -33357,11 +33289,11 @@
     ],
     "rsa security": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],

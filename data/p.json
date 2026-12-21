@@ -677,12 +677,6 @@
             "rating": 1
         }
     ],
-    "propak": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "pride dry cleaners": [
         {
             "type": 1,
@@ -1314,6 +1308,12 @@
         }
     ],
     "peel brow general store": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "p&q homestores": [
         {
             "type": 1,
             "rating": 1
@@ -2152,12 +2152,6 @@
         }
     ],
     "p&p real estate": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "p&q homestores": [
         {
             "type": 1,
             "rating": 1
@@ -5263,12 +5257,6 @@
             "rating": 1
         }
     ],
-    "papa johns pizza sandhurst": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "papa johns ta pj wood": [
         {
             "type": 1,
@@ -7576,12 +7564,6 @@
         }
     ],
     "parrock dental and implant centres": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "parry & franklin": [
         {
             "type": 1,
             "rating": 1
@@ -11150,12 +11132,6 @@
     "peak sport media": [
         {
             "type": 1,
-            "rating": 1
-        }
-    ],
-    "peak trinity church": [
-        {
-            "type": 2,
             "rating": 1
         }
     ],
@@ -15414,6 +15390,12 @@
         }
     ],
     "pesto": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "pestokill": [
         {
             "type": 1,
             "rating": 1
@@ -21903,12 +21885,6 @@
             "rating": 1
         }
     ],
-    "pixel power": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "pixel smart solutions": [
         {
             "type": 1,
@@ -25378,12 +25354,6 @@
         }
     ],
     "pneumowave": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "pneuride": [
         {
             "type": 1,
             "rating": 1
@@ -31325,12 +31295,6 @@
             "rating": 1
         }
     ],
-    "premier hytemp": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "premier it solution": [
         {
             "type": 1,
@@ -34685,12 +34649,6 @@
             "rating": 1
         }
     ],
-    "principles recruitment care agency": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "pringle richards sharratt": [
         {
             "type": 1,
@@ -35821,12 +35779,6 @@
             "rating": 1
         }
     ],
-    "pro scaff scaffholding": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "pro sentry": [
         {
             "type": 1,
@@ -35994,6 +35946,12 @@
         }
     ],
     "proactive facilities management": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "proactive medicare": [
         {
             "type": 1,
             "rating": 1
@@ -37315,11 +37273,11 @@
     ],
     "project a ventures management": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -41350,6 +41308,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "pura facades": [
         {
             "type": 1,
             "rating": 1

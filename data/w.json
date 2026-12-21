@@ -3317,12 +3317,6 @@
             "rating": 2
         }
     ],
-    "warm street": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "warm welcome hotels sthn": [
         {
             "type": 1,
@@ -4921,12 +4915,6 @@
             "rating": 1
         }
     ],
-    "watts farms packers": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "watts healthcare": [
         {
             "type": 1,
@@ -5490,6 +5478,12 @@
         }
     ],
     "wcg abbey": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "wcg chapel & field": [
         {
             "type": 1,
             "rating": 1
@@ -8765,6 +8759,12 @@
             "rating": 1
         }
     ],
+    "wessington cryogenics": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "west 1 castings": [
         {
             "type": 1,
@@ -10925,12 +10925,6 @@
             "rating": 1
         }
     ],
-    "weston": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "weston hall hotel": [
         {
             "type": 1,
@@ -10942,6 +10936,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "weston": [
         {
             "type": 1,
             "rating": 1
@@ -12692,12 +12692,6 @@
         }
     ],
     "whitecross mini market": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "whitefield academy trust": [
         {
             "type": 1,
             "rating": 1
@@ -15434,6 +15428,12 @@
         },
         {
             "type": 5,
+            "rating": 1
+        }
+    ],
+    "wimble associates": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -21433,11 +21433,11 @@
     ],
     "worldline it": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -22349,12 +22349,6 @@
             "rating": 1
         }
     ],
-    "wrm capinvest": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "wrong fuel recoveries": [
         {
             "type": 1,
@@ -22380,12 +22374,6 @@
         }
     ],
     "wrought iron worx": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "wrt technologies": [
         {
             "type": 1,
             "rating": 1
@@ -22916,6 +22904,12 @@
         }
     ],
     "wycliffe": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "wycombe dental clinic": [
         {
             "type": 1,
             "rating": 1

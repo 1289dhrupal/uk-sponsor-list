@@ -5863,12 +5863,6 @@
             "rating": 1
         }
     ],
-    "ecobuild green building consultants": [
-        {
-            "type": 3,
-            "rating": 3
-        }
-    ],
     "ecoduct": [
         {
             "type": 1,
@@ -8306,12 +8300,6 @@
         }
     ],
     "educy consultancy": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "edugiant": [
         {
             "type": 1,
             "rating": 1
@@ -11170,6 +11158,12 @@
         }
     ],
     "elderflower consulting": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "elderflower organic": [
         {
             "type": 1,
             "rating": 1
@@ -15880,6 +15874,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "emerton hotels": [
         {
             "type": 1,
             "rating": 1
@@ -27169,6 +27169,12 @@
             "rating": 1
         }
     ],
+    "eurosat distribution": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "euroscot engineering": [
         {
             "type": 1,
@@ -29200,12 +29206,6 @@
         }
     ],
     "evoke management london": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "evoke neurological rehabilitation": [
         {
             "type": 1,
             "rating": 1

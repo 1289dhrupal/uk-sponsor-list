@@ -8103,6 +8103,12 @@
             "rating": 1
         }
     ],
+    "fha security": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "fhdc": [
         {
             "type": 1,
@@ -12605,12 +12611,6 @@
             "rating": 1
         }
     ],
-    "fitted home alarms": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "fitted wardrobes": [
         {
             "type": 1,
@@ -16472,6 +16472,12 @@
         }
     ],
     "fogap consulting": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "fogstar": [
         {
             "type": 1,
             "rating": 1
@@ -20359,6 +20365,10 @@
         {
             "type": 2,
             "rating": 1
+        },
+        {
+            "type": 11,
+            "rating": 2
         }
     ],
     "four aces trading": [
@@ -22860,6 +22870,16 @@
         }
     ],
     "fresh & fresh london": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "fresh & wild ta whole foods market": [
+        {
+            "type": 5,
+            "rating": 1
+        },
         {
             "type": 1,
             "rating": 1
