@@ -10007,6 +10007,12 @@
             "rating": 1
         }
     ],
+    "salts healthcare": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "salts smoke house": [
         {
             "type": 1,
@@ -14182,6 +14188,12 @@
         }
     ],
     "sarastro": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "saraswathy retail": [
         {
             "type": 1,
             "rating": 1
@@ -18424,6 +18436,12 @@
         }
     ],
     "scl fi-": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "scm advisors": [
         {
             "type": 1,
             "rating": 1
@@ -35789,12 +35807,6 @@
             "rating": 1
         }
     ],
-    "sift": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "sifted eu": [
         {
             "type": 1,
@@ -36175,11 +36187,11 @@
     ],
     "signal media": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -46326,6 +46338,12 @@
         }
     ],
     "smartshift technology": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "smartsoft": [
         {
             "type": 1,
             "rating": 1

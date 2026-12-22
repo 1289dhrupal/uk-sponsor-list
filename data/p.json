@@ -809,12 +809,6 @@
             "rating": 1
         }
     ],
-    "punjab balti house": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "pantry convenience store": [
         {
             "type": 1,
@@ -13565,6 +13559,12 @@
             "rating": 1
         }
     ],
+    "peoplewith": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "pep general maintenance": [
         {
             "type": 1,
@@ -15109,13 +15109,19 @@
             "rating": 1
         }
     ],
-    "personetics technologies": [
+    "personatech": [
         {
             "type": 1,
             "rating": 1
-        },
+        }
+    ],
+    "personetics technologies": [
         {
             "type": 5,
+            "rating": 1
+        },
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -23729,6 +23735,12 @@
             "rating": 1
         }
     ],
+    "platformx communications": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "platine construction": [
         {
             "type": 1,
@@ -32332,12 +32344,6 @@
         }
     ],
     "prestige constructions": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "prestige dental": [
         {
             "type": 1,
             "rating": 1

@@ -12327,10 +12327,6 @@
         {
             "type": 1,
             "rating": 1
-        },
-        {
-            "type": 5,
-            "rating": 1
         }
     ],
     "red line pharmacovigilance": [
@@ -28140,6 +28136,12 @@
     "rodney melville & partners": [
         {
             "type": 1,
+            "rating": 1
+        }
+    ],
+    "rodopi renewables": [
+        {
+            "type": 5,
             "rating": 1
         }
     ],

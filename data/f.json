@@ -5109,12 +5109,6 @@
             "rating": 1
         }
     ],
-    "fast food cumbernauld trading": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "fast food experts": [
         {
             "type": 1,
@@ -6128,6 +6122,12 @@
         }
     ],
     "fc fleet": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "fc hospitality": [
         {
             "type": 1,
             "rating": 1
@@ -8180,16 +8180,16 @@
         },
         {
             "type": 3,
-            "rating": 3
+            "rating": 1
         }
     ],
     "fiamm": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -16519,6 +16519,12 @@
             "rating": 1
         }
     ],
+    "folio": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "folio technologies": [
         {
             "type": 1,
@@ -22456,6 +22462,12 @@
         }
     ],
     "freelands": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "freelove studio": [
         {
             "type": 1,
             "rating": 1
