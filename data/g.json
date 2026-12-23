@@ -3243,12 +3243,6 @@
             "rating": 1
         }
     ],
-    "gandhi gravesend": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "gandhi oriental foods": [
         {
             "type": 1,
@@ -18917,12 +18911,6 @@
             "rating": 1
         }
     ],
-    "goldwest restaurants": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "goleudy community church criccieth": [
         {
             "type": 2,
@@ -18931,11 +18919,11 @@
     ],
     "golf genius": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -25328,6 +25316,12 @@
         }
     ],
     "greendent": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "greendrop healthcare": [
         {
             "type": 1,
             "rating": 1

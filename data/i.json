@@ -2599,19 +2599,13 @@
             "rating": 1
         }
     ],
-    "iconics": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "iconiq capital": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -3313,6 +3307,10 @@
     ],
     "idemitsu europe": [
         {
+            "type": 5,
+            "rating": 1
+        },
+        {
             "type": 3,
             "rating": 1
         }
@@ -3746,6 +3744,12 @@
         }
     ],
     "iexpand consultancy": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "if atelier": [
         {
             "type": 1,
             "rating": 1
@@ -6478,6 +6482,12 @@
         }
     ],
     "immigration advice service": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "immigration advisers institute": [
         {
             "type": 1,
             "rating": 1
@@ -24574,6 +24584,12 @@
         }
     ],
     "immigration and visa": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "immigration help": [
         {
             "type": 1,
             "rating": 1

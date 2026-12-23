@@ -9215,12 +9215,6 @@
             "rating": 1
         }
     ],
-    "care and support tm": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "care and training": [
         {
             "type": 1,
@@ -13412,6 +13406,12 @@
         }
     ],
     "castle crew": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "castle dairies": [
         {
             "type": 1,
             "rating": 1
@@ -19884,6 +19884,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "challenge partners": [
         {
             "type": 1,
             "rating": 1
@@ -27593,39 +27599,33 @@
             "rating": 1
         }
     ],
-    "christ apostolic church river of life": [
-        {
-            "type": 2,
-            "rating": 1
-        }
-    ],
     "christ apostolic church stockwell": [
-        {
-            "type": 2,
-            "rating": 1
-        },
         {
             "type": 11,
             "rating": 2
+        },
+        {
+            "type": 2,
+            "rating": 1
         }
     ],
     "christ apostolic church throne of grace and mercy": [
         {
-            "type": 2,
-            "rating": 1
-        },
-        {
             "type": 7,
             "rating": 2
+        },
+        {
+            "type": 2,
+            "rating": 1
         }
     ],
     "christ apostolic church wonders assembly": [
         {
-            "type": 11,
+            "type": 7,
             "rating": 2
         },
         {
-            "type": 7,
+            "type": 11,
             "rating": 2
         },
         {
@@ -29122,12 +29122,6 @@
         }
     ],
     "churchill health care": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "churchill house securities": [
         {
             "type": 1,
             "rating": 1
@@ -47299,6 +47293,12 @@
             "rating": 1
         }
     ],
+    "copenhill": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "copenhilll": [
         {
             "type": 1,
@@ -55713,12 +55713,6 @@
             "rating": 1
         }
     ],
-    "crouch waterfall": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "crouchers hotel": [
         {
             "type": 1,
@@ -59196,12 +59190,6 @@
         },
         {
             "type": 5,
-            "rating": 1
-        }
-    ],
-    "cushty bites": [
-        {
-            "type": 1,
             "rating": 1
         }
     ],

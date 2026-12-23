@@ -14199,6 +14199,12 @@
             "rating": 1
         }
     ],
+    "perfect32 healthcare": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "perfectalign": [
         {
             "type": 1,
@@ -36973,11 +36979,11 @@
     ],
     "profisee software": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],

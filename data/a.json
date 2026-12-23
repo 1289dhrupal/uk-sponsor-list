@@ -9779,6 +9779,12 @@
             "rating": 1
         }
     ],
+    "abundant housing support cic": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "aburi restaurant": [
         {
             "type": 1,
@@ -15663,6 +15669,12 @@
             "rating": 1
         }
     ],
+    "adessh global refrigeration and air-conditioning": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "adeta family": [
         {
             "type": 1,
@@ -18282,6 +18294,12 @@
             "type": 5,
             "rating": 1
         },
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "aegis vaults t/as cardiff gold": [
         {
             "type": 1,
             "rating": 1
@@ -23445,11 +23463,11 @@
     ],
     "air algerie": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -30433,12 +30451,6 @@
             "rating": 1
         }
     ],
-    "alfred cheyne engineering": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "alfred franks & bartlett": [
         {
             "type": 1,
@@ -34446,6 +34458,12 @@
         }
     ],
     "alpha calligraphic research cambridge": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "alpha capital": [
         {
             "type": 1,
             "rating": 1
@@ -42726,12 +42744,6 @@
         }
     ],
     "angel cars woking": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "angel catering & event": [
         {
             "type": 1,
             "rating": 1
@@ -52728,6 +52740,12 @@
         },
         {
             "type": 5,
+            "rating": 1
+        }
+    ],
+    "arish contractors": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],
@@ -66989,12 +67007,6 @@
             "rating": 1
         }
     ],
-    "automated engineering": [
-        {
-            "type": 3,
-            "rating": 1
-        }
-    ],
     "automated wire bending": [
         {
             "type": 1,
@@ -67211,19 +67223,13 @@
             "rating": 1
         }
     ],
-    "autopickr": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "autoprotect mbi": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],

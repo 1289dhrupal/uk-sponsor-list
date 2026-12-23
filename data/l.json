@@ -1741,12 +1741,6 @@
             "rating": 1
         }
     ],
-    "la petite auberge": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "la petite brassiere": [
         {
             "type": 1,
@@ -8227,6 +8221,12 @@
             "rating": 1
         }
     ],
+    "leagrave mot centre": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "league of british muslims": [
         {
             "type": 2,
@@ -14021,6 +14021,20 @@
             "rating": 1
         }
     ],
+    "light of grace international christian centre": [
+        {
+            "type": 2,
+            "rating": 1
+        },
+        {
+            "type": 7,
+            "rating": 2
+        },
+        {
+            "type": 11,
+            "rating": 2
+        }
+    ],
     "light print": [
         {
             "type": 1,
@@ -14156,6 +14170,12 @@
         }
     ],
     "lightgreen it solutions": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "lighthearted ai health": [
         {
             "type": 1,
             "rating": 1
@@ -17158,6 +17178,12 @@
         }
     ],
     "little asia": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "little avanti nursery": [
         {
             "type": 1,
             "rating": 1

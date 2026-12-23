@@ -3153,18 +3153,6 @@
             "rating": 1
         }
     ],
-    "jaggi & company": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "jaggi & co insurance brokers": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "jagita": [
         {
             "type": 1,
@@ -11783,20 +11771,14 @@
             "rating": 1
         }
     ],
-    "john cox cold stores & distribution": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "john crane": [
-        {
-            "type": 1,
-            "rating": 1
-        },
         {
             "type": 9,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         },
         {
             "type": 5,
@@ -15722,6 +15704,12 @@
         },
         {
             "type": 5,
+            "rating": 1
+        }
+    ],
+    "jumping rivers": [
+        {
+            "type": 1,
             "rating": 1
         }
     ],

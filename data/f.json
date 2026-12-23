@@ -10089,6 +10089,12 @@
             "rating": 1
         }
     ],
+    "fingals bakery": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "fingdom financial consultants": [
         {
             "type": 1,
@@ -12010,12 +12016,6 @@
         }
     ],
     "first-stops trading": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "first-string homes": [
         {
             "type": 1,
             "rating": 1
@@ -20308,7 +20308,7 @@
     "fountain nursing home": [
         {
             "type": 1,
-            "rating": 4
+            "rating": 1
         }
     ],
     "fountain of health": [
