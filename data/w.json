@@ -10965,12 +10965,6 @@
             "rating": 1
         }
     ],
-    "weston park dental surgeons": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "weston store & po": [
         {
             "type": 1,
@@ -22827,19 +22821,13 @@
             "rating": 1
         }
     ],
-    "wwss": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "wwt emea": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],

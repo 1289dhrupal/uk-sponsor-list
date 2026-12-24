@@ -3377,12 +3377,6 @@
             "rating": 1
         }
     ],
-    "lakshnas retail": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "laku": [
         {
             "type": 1,
@@ -6207,6 +6201,12 @@
             "rating": 1
         }
     ],
+    "lattice visual": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "lattimer": [
         {
             "type": 1,
@@ -7503,14 +7503,20 @@
             "rating": 1
         }
     ],
-    "lcuk artists": [
-        {
-            "type": 4,
-            "rating": 2
-        },
+    "lct international": [
         {
             "type": 1,
             "rating": 1
+        }
+    ],
+    "lcuk artists": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 4,
+            "rating": 2
         }
     ],
     "lcuk brent cross": [
@@ -9282,6 +9288,12 @@
         }
     ],
     "leelin": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "leemark engineering hayes": [
         {
             "type": 1,
             "rating": 1

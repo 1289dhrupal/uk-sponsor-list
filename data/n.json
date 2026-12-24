@@ -9445,6 +9445,12 @@
             "rating": 1
         }
     ],
+    "neurotherapeutics": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "neutral wireless": [
         {
             "type": 1,
@@ -12994,12 +13000,6 @@
         }
     ],
     "newman law": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "newman offices": [
         {
             "type": 1,
             "rating": 1
@@ -25867,6 +25867,12 @@
             "rating": 1
         }
     ],
+    "nuclearmedix": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "nucleome therapeutics": [
         {
             "type": 1,
@@ -26518,6 +26524,12 @@
         }
     ],
     "nursery village": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "nurses": [
         {
             "type": 1,
             "rating": 1

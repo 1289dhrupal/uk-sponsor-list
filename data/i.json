@@ -3437,6 +3437,12 @@
             "rating": 1
         }
     ],
+    "idg international marketing europe": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "idi plumbing": [
         {
             "type": 1,
@@ -9945,13 +9951,19 @@
             "rating": 1
         }
     ],
+    "industrial & tractor": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "industrial bank of korea": [
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         },
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         }
     ],
@@ -20863,11 +20875,11 @@
     ],
     "ironclad contracting": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],

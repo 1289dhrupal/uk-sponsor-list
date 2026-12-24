@@ -1,4 +1,10 @@
 {
+    "v installations mechanical handling": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "victorious tattoo glasgow": [
         {
             "type": 1,
@@ -3942,16 +3948,6 @@
             "type": 9,
             "rating": 2
         },
-        {
-            "type": 5,
-            "rating": 1
-        },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "vauban technologies": [
         {
             "type": 5,
             "rating": 1
@@ -12421,6 +12417,12 @@
             "rating": 1
         }
     ],
+    "vitastock": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "vitec": [
         {
             "type": 5,
@@ -15626,12 +15628,6 @@
         }
     ],
     "vvii": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "vvin": [
         {
             "type": 1,
             "rating": 1

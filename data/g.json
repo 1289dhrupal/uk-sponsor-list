@@ -8433,6 +8433,12 @@
             "rating": 1
         }
     ],
+    "germane care": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "germane consultancy": [
         {
             "type": 1,
@@ -13683,18 +13689,24 @@
             "rating": 1
         }
     ],
+    "global fan network": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "global fashion": [
         {
             "type": 5,
             "rating": 1
         },
         {
-            "type": 1,
-            "rating": 1
-        },
-        {
             "type": 9,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "global fashion manchester": [
@@ -30023,11 +30035,11 @@
     ],
     "gulzare madina islamic welfare trust": [
         {
-            "type": 7,
+            "type": 11,
             "rating": 2
         },
         {
-            "type": 11,
+            "type": 7,
             "rating": 2
         },
         {

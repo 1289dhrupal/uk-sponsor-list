@@ -8963,24 +8963,14 @@
             "rating": 1
         }
     ],
-    "deen consult": [
-        {
-            "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 4,
-            "rating": 2
-        }
-    ],
     "deen trust international": [
-        {
-            "type": 1,
-            "rating": 1
-        },
         {
             "type": 7,
             "rating": 2
+        },
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "deenex intl": [
@@ -12293,11 +12283,11 @@
     ],
     "deprom lv": [
         {
-            "type": 1,
+            "type": 5,
             "rating": 1
         },
         {
-            "type": 5,
+            "type": 1,
             "rating": 1
         }
     ],

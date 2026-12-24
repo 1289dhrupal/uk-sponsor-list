@@ -915,6 +915,10 @@
     ],
     "a g of c": [
         {
+            "type": 5,
+            "rating": 1
+        },
+        {
             "type": 1,
             "rating": 1
         }
@@ -13743,19 +13747,13 @@
             "rating": 1
         }
     ],
-    "actronics": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
     "acts community church": [
         {
-            "type": 1,
+            "type": 2,
             "rating": 1
         },
         {
-            "type": 2,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -17267,6 +17265,12 @@
             "rating": 1
         }
     ],
+    "advanced fibreoptic engineering": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "advanced flourish care": [
         {
             "type": 1,
@@ -20284,12 +20288,6 @@
         }
     ],
     "ag surveying": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "ag technologies": [
         {
             "type": 1,
             "rating": 1
@@ -40403,6 +40401,12 @@
             "rating": 1
         }
     ],
+    "ampoxe": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "ampthill and district community rugby club": [
         {
             "type": 12,
@@ -41076,12 +41080,6 @@
         }
     ],
     "anabia food": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "anabia transports": [
         {
             "type": 1,
             "rating": 1
@@ -67838,12 +67836,6 @@
         }
     ],
     "avant healthcare": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "avant restaurants": [
         {
             "type": 1,
             "rating": 1

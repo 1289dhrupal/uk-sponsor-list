@@ -6603,11 +6603,11 @@
     ],
     "safehead": [
         {
-            "type": 1,
+            "type": 3,
             "rating": 1
         },
         {
-            "type": 3,
+            "type": 1,
             "rating": 1
         }
     ],
@@ -6677,14 +6677,20 @@
             "rating": 1
         }
     ],
-    "saferad": [
-        {
-            "type": 9,
-            "rating": 2
-        },
+    "safer1 logistics": [
         {
             "type": 1,
             "rating": 1
+        }
+    ],
+    "saferad": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 9,
+            "rating": 2
         },
         {
             "type": 5,
@@ -14021,6 +14027,12 @@
             "rating": 1
         }
     ],
+    "sarah jane pidgley": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "sarah laird": [
         {
             "type": 4,
@@ -15528,6 +15540,12 @@
         }
     ],
     "savasaachi marketing agency": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "savay hospitality": [
         {
             "type": 1,
             "rating": 1
@@ -60119,6 +60137,12 @@
             "rating": 1
         }
     ],
+    "spring cc": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "spring che": [
         {
             "type": 1,
@@ -60186,12 +60210,6 @@
         }
     ],
     "spring pharmacy": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "spring production": [
         {
             "type": 1,
             "rating": 1
@@ -62073,6 +62091,12 @@
         {
             "type": 11,
             "rating": 2
+        }
+    ],
+    "sri santeeswara exim private": [
+        {
+            "type": 1,
+            "rating": 1
         }
     ],
     "sri saradhi it solutions": [
@@ -67125,6 +67149,12 @@
             "rating": 1
         }
     ],
+    "stamps and stamps": [
+        {
+            "type": 3,
+            "rating": 3
+        }
+    ],
     "stan west": [
         {
             "type": 1,
@@ -67308,10 +67338,6 @@
     "standish management": [
         {
             "type": 1,
-            "rating": 1
-        },
-        {
-            "type": 5,
             "rating": 1
         }
     ],
@@ -70459,6 +70485,12 @@
             "rating": 1
         }
     ],
+    "stephen einhorn": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "stephen fitzpatrick": [
         {
             "type": 12,
@@ -72676,12 +72708,6 @@
         }
     ],
     "stoneycroft healthcare": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "stoneyford sc": [
         {
             "type": 1,
             "rating": 1
@@ -82106,6 +82132,12 @@
         }
     ],
     "surya hotels": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "surya logistics": [
         {
             "type": 1,
             "rating": 1

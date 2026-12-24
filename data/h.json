@@ -6996,7 +6996,7 @@
     "harbour rise care home": [
         {
             "type": 1,
-            "rating": 4
+            "rating": 1
         }
     ],
     "harbour solutions": [
@@ -7722,12 +7722,6 @@
         }
     ],
     "harley street dental clinic": [
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "harley street dental studio": [
         {
             "type": 1,
             "rating": 1
@@ -9470,12 +9464,6 @@
             "type": 5,
             "rating": 1
         },
-        {
-            "type": 1,
-            "rating": 1
-        }
-    ],
-    "harvey and london": [
         {
             "type": 1,
             "rating": 1
@@ -11894,6 +11882,12 @@
         }
     ],
     "hb broxbourne": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
+    "hb couriers": [
         {
             "type": 1,
             "rating": 1
@@ -25513,6 +25507,12 @@
             "rating": 1
         }
     ],
+    "homecare domiciliary & domestic": [
+        {
+            "type": 1,
+            "rating": 1
+        }
+    ],
     "homecare haven": [
         {
             "type": 1,
@@ -33840,6 +33840,16 @@
         },
         {
             "type": 1,
+            "rating": 1
+        }
+    ],
+    "hypersonica": [
+        {
+            "type": 1,
+            "rating": 1
+        },
+        {
+            "type": 5,
             "rating": 1
         }
     ],
